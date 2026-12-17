@@ -1,61 +1,33 @@
-DAILY FEEDBACK TEMPLATE — 2026-12-16
+DAILY FEEDBACK TEMPLATE — 2026-12-17
 Fill in each field with: good / bad / (or a short note).
 Rate every story — both SELECTED picks and the ones not chosen.
-When done, save this as feedback/2026-12-16.txt and commit it.
+When done, save this as feedback/2026-12-17.txt and commit it.
 
 ##################################################
 CITY: Greater Toronto Area
 ##################################################
 
---- Greater Toronto Area | Story 1 --- [✓ SELECTED]  (2 source(s))
-Headline: Toronto synagogue, U.S. Consulate shootings have 'hallmarks of Iran tradecraft,' says CSIS head - CBC
-URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWhvQzR4UUh1Sk1hbVctTFdJNnhaM2V1SXpKLXkzN3JpVkVHX2RSVEpUSnVvQ25FdzJWd0ktY1ViU0ZEOVVmdElPMkFJUlpuZ1JRR1F0Z29ESHFpeEZQdGxQd0xLY0lZT3NzcVVWRmV3WXp1R005XzU2MnlERGFaeEwwWQ?oc=5
-Feed: GoogleNews
-Category: Politics
-Summary: The head of CSIS stated that recent shootings at a Toronto synagogue and the U.S. Consulate bear the hallmarks of Iranian tradecraft. Canadian intelligence is actively investigating these incidents for potential foreign state involvement and security implications.
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- Greater Toronto Area | Story 2 --- [not selected]  (2 source(s))
-Headline: Former NHL GM rips into Toronto Maple Leafs coach over Gavin McKenna - blogTO
-URL: https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVkzWGZjR3ZSUW5hVDhMNjFPVTFGX08yVENERHQ3QWZIVUpZVC1vSUpteXU5WnVwMnFTcDF1RkhscW1ZT3JBYXl6NjRSd0g3VzNBRk44TUUxbWRwRGJKUFhtS2pLZ1M0dFplMFRzZS1SOVpNbWc0RDBSZ0FDckdUZGVlSC1zUm84am92Rw?oc=5
+--- Greater Toronto Area | Story 1 --- [not selected]  (3 source(s))
+Headline: Toronto FC names Brian Priske new head coach as club looks to end playoff struggles - NOW Toronto
+URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxQV00xRmxrNVFQWGdaeVZJak5tREViQzlUNmVJRTZQOUdkWUVBOWFhZjc3eVVGeFZJY1IzczVOQk9lakVxeGtWQlRUcjc3Y2tqLVZTUVZSM0VyV0dtUnRXWlBwY3VkTWtTUVN3VkJMZFpYVDFoajNEOVp6UVNNR1lrdWlQYkw?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 3 --- [not selected]  (2 source(s))
-Headline: Pedestrian struck by vehicle; major road closed in Mississauga - insauga.com
-URL: https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1dsQ0tXVmtfUEhPVDM2Wm1qZE1zbVhQdVBVRG5oYnl6b29HcFhrU1hPbldSSGM3WDJ0UHB5N0hiWEhTVkxxeHJ2ZmV1OS10a2pQUkFOR3FUU2VsVWpEZjJ5cDdRX3BEY1o4cUYyNlBNVkRKMkdmZ3ZKMWo2X0JQWC04VC1hQWVmU0JkZFBJRQ?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Greater Toronto Area | Story 4 --- [✓ SELECTED]  (4 source(s))
+--- Greater Toronto Area | Story 2 --- [✓ SELECTED]  (4 source(s))
 Headline: Mpox outbreak declared in Toronto due to 'pretty significant' jump in cases: TPH - CBC
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMijAFBVV95cUxNa1NSX2phSGN5NzlLRUJ3ZlZuNTR5WXBRNFhGTmhIM2ROX253Z1NfbWE2Ulk5QmY2MmNOVk9MUjY1NWNmbHEyWjlWa0hLNUpSOUl6bDlXTUpqMGlweHc4YWZ5YUltVFhJalJWdmMtblg5dlNTWE5vNWwtd0h4ZUdFVWZuOXg2U3FtZjdUZQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBtXZR0mXhoCvvd1u13FeBIDf-XSQciZthhnNFNptximiIqMPsgN_wMOL6yJnx7LWIuCNjBfldjw4HLMkSPj-p2LCLwMmVX
 Feed: NewsAPI
 Category: Health
-Summary: Toronto Public Health has declared an mpox
+Summary: Toronto Public Health has declared an mpox outbreak following a significant increase in local infections. Authorities are strongly urging eligible residents to get vaccinated to help control the spread of the virus.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 5 --- [not selected]  (2 source(s))
-Headline: Toronto FC hires Priske after missing MLS playoffs for last six seasons - ESPN
-URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMigAFBVV95cUxNUms3U2Z0LWtlODl1Yjd5N3BqNnl6V1QwY2Q5MFRvRVpGTUNaZmY2RlZVaEZ2S1lYQmV6cG9EMjZkOVc3WWs3YVJCZ0F1aWZaS2JVc0Vndm5KZHhGM1p2c3lTLVloQTdMelJYenE0bmxmOXJlcjF4czJTSVFQMXpibQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9w7CvmDfCP2s91x7aFi5svrBf1WZ5KSuiLFlce18WU0OutIQV7Ukn3eDSAqGXPkC5zbIGCwwL-232HGHo6TYpYfL7FbXqMU
-Feed: NewsAPI
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Greater Toronto Area | Story 6 --- [not selected]  (2 source(s))
+--- Greater Toronto Area | Story 3 --- [not selected]  (2 source(s))
 Headline: Carney won't attend Modi's Toronto stadium rally on Friday - CBC
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMibEFVX3lxTE81SVAtT2d5b20ydXo2Qml0ZklSQWhyMVBGQ3BXcFBUNW44TlpCcExUcWVXLXd4SUlfeUY4V1JkLUItUThhTkRPUnNhWHZvbmZDb0VvdXV5VkNYRXBBalpOcXdNYnB1ZGx5Mnl3OA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAzTAP6aIS3dSyXwv_fIQ-hGoTsKJ5uNPG7kF17J3WPngkPr1-yUpkad_PlPPG5uQYvSx3xSIvN0wm4vC-VzZ6J0rzH1w1T
 Feed: NewsAPI
@@ -63,7 +35,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 7 --- [not selected]  (2 source(s))
+--- Greater Toronto Area | Story 4 --- [not selected]  (2 source(s))
 Headline: Anthropic’s latest discovery is out of this world
 URL: https://www.businessinsider.com/phd-student-anthropic-claude-disovery-new-dwarf-planet-candidate-2026-12
 Feed: NewsAPI
@@ -71,87 +43,127 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 8 --- [✓ SELECTED]  (1 source(s))
-Headline: Six Arrested, One Wanted in Project REPO, a Motor Vehicle Financing Fraud Investigation - Toronto Police Service
-URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNOE9yblZXTFFlQnpteGFuS3pObHkzUGpyWkhEbU9HYXJXc2J2ZmZPZzgzcmI5MUdIODhHTGVxcTVSYURMUkdyR1ExQTJwNTdNaHZyVm1lS2NzREJGZ2JxcUpB?oc=5
+--- Greater Toronto Area | Story 5 --- [not selected]  (1 source(s))
+Headline: 1 injured in downtown Toronto stabbing; suspect sought - CityNews Toronto
+URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDFuTXdORHlMeHRFTHFnamdVNTNzNzkzdDI0cGJrWGdWZDdoU1ZlUzFic2xmTGp3S3VXaWtGTGpyNlg3SGpzWmplNE5lYVV5QTFEU0dyM05sRXQ0RTJFOUtLN0lna0FZOUdqYmJXb19Ud09rb01lOVBBMm1TMlBobjlKa2dXbFV6NFE?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Greater Toronto Area | Story 6 --- [not selected]  (1 source(s))
+Headline: 15 things to do in Toronto this weekend - blogTO
+URL: https://news.google.com/rss/articles/CBMifkFVX3lxTE9SUFVoQUMzNkxDQ0N2cHI0QmNMejhEdnNOTmZvV1gwUExDUFFNWXIzS0kxcGprYXhfYVJUaEJ1NER6UWtZWkh5RzhNck1rV1A0ZFByZUhBMGZkQ2l3RkdYaVpBVHV5SzlXblJidUF0c1JKcjdtdkh2UDNyS2Fvdw?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Greater Toronto Area | Story 7 --- [not selected]  (1 source(s))
+Headline: 'I regret it every day': Former Raptors assistant coach reflects on decision to join Toronto - TorontoToday.ca
+URL: https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTJERzZwMEFuSmlzR0lmRzlWUVpXdV9wZFZET1lRNU1hOXN5RVVibTg5Vy11bm1SY2daRUllSzNBTzREM2NSNGs2WVNKN0JtaDFKemR5Vm5SMTI1d3lYdkEyOVZlcjhnRUxpTEhGUmRPY3BDNnVwT2xfbjF5YXpwUmIwMXhwMXRCQWowbnd1ZXlDN2xJRXB1NlpB?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Greater Toronto Area | Story 8 --- [not selected]  (1 source(s))
+Headline: Missing Person, York Street and Front Street West area - Toronto Police Service
+URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zLWQ4ZDVpVUxWb2lsaGRzWWc0UllfdnlxVU9kVFpfQW9GQ0JXSjFOOWx5dFlGRVdjTGlIcFR4WFFfcVFINVgtcTFFN3FlQW5rYkpiSGpmYVgwaTRjUW5zX2ZR?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Greater Toronto Area | Story 9 --- [✓ SELECTED]  (1 source(s))
+Headline: 60-year-old man dead after vehicle struck by loose tire on Highway 401: OPP - CBC
+URL: https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDN0SzE5MHFGSE05TXE4d0dIY08zQU9vMGJaQUhxY3lEdGRBLVNLVV9JYjd6aVdFbUotUE1ZYnFNRUhaVlpRUlMxQmhJX0p1bVFKdm1JcDU4NGZXTklmdUlLby1PUzhlRlowcElzM1lUU1Q0ZVA1ZWZ4YzdIZU54QVh6UDd2LURKZ3gzemhSRzJpN0tYNkxnTw?oc=5
 Feed: GoogleNews
 Category: Local
-Summary: Toronto police arrested six individuals and are searching for a seventh in connection with a motor vehicle financing fraud scheme named Project REPO. The ongoing investigation targets fraudulent activities related to automobile loans and financing within the area.
+Summary: A sixty-year-old man died after a loose tire struck his vehicle on Highway 401. The Ontario Provincial Police are investigating the fatal incident.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 9 --- [not selected]  (1 source(s))
-Headline: Mailed penalty notices to expand across Mississauga this winter - City of Mississauga
-URL: https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3VzSEt2clg4RVd2ZWRyekZSejdLakU4Sk9hZEVsZENDdE9qcHRNTEFTWGs2R2hsN3YyTl9vS1FkLU0yeU1FQXB1YW9QVTQ3RjJ1WnpiVUtxSExmdGRaVkpmaTJWZVB1aXV1aURDUkJwUEY2cHUyZUZSd09GVUpEZXhCRm1xTHJpMFN4bmNEOXRsQmtDRzZVNjg5QjJfYmc4ejU3bG9hZG9sQ2pCNnRJbDFlY2RDcXYwSDY5YklB?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
 --- Greater Toronto Area | Story 10 --- [not selected]  (1 source(s))
-Headline: A Path to Mississauga Part 4: What Comes Next? - Modern Mississauga Media
-URL: https://news.google.com/rss/articles/CBMimgFBVV95cUxNVE15UXNCcHpZX0ZHX0tSOTBEZlVjWF9ZUlBRUDJ6S0d1SHVjbmFEYk5iWFVCemVMOHV5T0xqWkZmQV81eThmeThhNXp2dVlxR0p1N244U3UwcFVnaDVoc2RmU3R1WGN6b09SS3JGa0lWbWE3cS1fdEpUNC10WFk5b0o5RWRFcmNGRk9udVAzOGQ1Y3dnemlGQkF3?oc=5
+Headline: Blue Jays History: Toronto acquires reigning NL Cy Young winner - Jays Journal
+URL: https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEJ1SXcwM2hmYmRPZGsyY0pVQ253ZHUxZm5kR1Blbnlmcy1lX0pnNkVaU3F3b2x6WTYyMGZIakFyUmdMLWladjMwTjlzQ1lvUW9JTlAtdmNmN2NCcks1a2U5UTFDRkgycTItSWtLOG9jMnd5S1JaWHM2a2pFMHl3eG1ZS3pXal9wT0ZrdEprOA?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- Greater Toronto Area | Story 11 --- [not selected]  (1 source(s))
-Headline: Toronto winter markets 2026 - https://thegreenline.to/
-URL: https://news.google.com/rss/articles/CBMickFVX3lxTFBZeXRrWjZIS2lIcFNTZ01LMWVZZlJzZUMtbjVvX1lIalZOckQ1WjRoX3VFRnFDUDMtc2RHWG95em9RbHo5dUF2TWhNcEZLc3VBa2s1REZNWU5SakZPM0t6dUZSV3Z3MUk5S0RHNzhmVVFjdw?oc=5
+Headline: GAME DAY @ Devils | Dec. 17, 2026 - NHL.com
+URL: https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdjFPcTN6d0VUYU9ocWp0NU5TVlRseVktTW5kblExc21zS2NYek1LcTF2d0Q5RWVHVnQyUjl2OE5vajk2X3p3M1RPMENNa0taOXhUS3FlMjA2SEFIMkFaUlZ6c2cxRzNBR2FEWTlDWE8?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- Greater Toronto Area | Story 12 --- [not selected]  (1 source(s))
-Headline: Restaurants Open on December 24 in Toronto - Tastet
-URL: https://news.google.com/rss/articles/CBMiekFVX3lxTFA1QnNPYXJQdkNqQ0VMWl9ZRmNtYjk2OFppMU50eVlIeURISmxBdXhsSG5STzJPc25XdDYzTGZDUkpvYkd3LVJ3aUpYQWg4Mzg5aWtfLW5lOU5rNDZXZVZqRmdCZm1rVDdaYUsybU1VaU1nUi1XMU4xaWF3?oc=5
+Headline: Will Toronto see a white Christmas this year? - CP24
+URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkhlN3VKNmJ6aDFWOFdOdnNzeEpCVFFpWVlSa0J2TGZCMG5aMUl2UmtBdWNxY3VFcWhGREhULU5xbi00QlEzWXdFMEotVDVzeWNwajVWU3F1c2RtUGdUWW9lek02dUp2M0c2elhuRl9oNGJlM2V4WV82bXgyQ09vcUJlM1VrZ2Nra3d1VG15dVhxdDFmLWc?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- Greater Toronto Area | Story 13 --- [not selected]  (1 source(s))
-Headline: 2026 Toronto Patriots vs Mississauga Chargers - FloHockey
-URL: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iZkpPZko5MUVxSmtOdi1DVDJBOGstRG1sd1p5QTBaODV2SzRObnE4bVpnTXlEOFFxc0U0T1ZvNTRYMU1ETnZoQkJWY2kzbzQzRjNsa2t1aDg?oc=5
+Headline: Stars & Stories Live: The Story of Ozzy Osbourne - City of Mississauga
+URL: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdXQtdDZvc3FGZEZ3dGJ5QldkaEs3VGo2SWN6WGdsTzVOa2dLYmx1RE0wV0F6RmZ4UXE5ZHhRc0o1cm9UR2d5dU5CdDBfWGJPbmgwcnZkWGctUXgwWTZDTXd4MzNIMl9fb296MklyTnRudk96ZVZtZV9YQmE4aW9rTm1hOUNvbmg4NW95aUtvQUx4Sk1uZ0RvYks2MU1HRHhHbTdrVGNVVXdxdzJhNjA3U2czU05Ib3VPaTRZSUlSRWk0R09NZ29Zamc1UzVlakVvRFdfTXYybkpma1ZCbWkw?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- Greater Toronto Area | Story 14 --- [not selected]  (1 source(s))
-Headline: GAME DAY 411: Dec. 18 – Holiday Bash - Toronto Rock
-URL: https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQUVvM2FSMF85b21Mdm41c0Rma2ZXV01RV0Vrb0Y0Z1o1akVYZGcwaWUyMThOemtqRHM4XzJNR3Y0MWRNUTVlaVNHWXlPT2tsb2E3YW96WjE2d25LcDgtMlRQYVZnNXMwVjk1NS1aVQ?oc=5
+Headline: Ex-Maple Leafs coach makes honest admission about media pressure in Toronto - Yahoo Sports
+URL: https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVRaXzg1aWR3TEdUYm9aNnR2SWVPeFpjbk9xS0dSN3hSMTd2d2hlamQwLW9HN0lQRE9pX0o2cWpmYkFlZkt5NHlfcFlTUXRHcVNNeF95VVJQdlpEZWtRd19kZFJ4U1BFQ0U1ZW9pY01mM3BfY0JzTlZmYmFDNURVWkF3QWNudw?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 15 --- [✓ SELECTED]  (1 source(s))
-Headline: Milhaus enters Canada with $100M Mississauga rental project - RENX
-URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmlfUDBFUXFaY1NVaE5YMTVwcVpQSVVBVjdxMXpWSWkwUG1FLUZsTWRHeHZldHRCZENhNGE1TkgtaGhCdmR6SEFJYzhIbjM2NnZUQ0NMcW01dFdZWkg4MXQyZDZFb2FOb3lrVGlwQkp1a05wZElXUmhEWUVSdm82OVZ1ZTk?oc=5
+--- Greater Toronto Area | Story 15 --- [not selected]  (1 source(s))
+Headline: Blue Jays’ Carson Seymour on playing in Toronto: ‘Having a whole country behind you is awesome’ - Blue Jays Nation
+URL: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd1NoMHZpS3hxX0FzdU03Q1hpMzJPZGNieWxPaWYyNnF0YVg3cDU5NkcyVGlodnJqY3h4ZHM1UE5DeTM0YWo0UnI3YVJwOGNfUGItTGVnckljbHg2T2dnQTFRcERaQVV5aXlsRXVsV0VFR28wMl9rWGM4ck9yNTVXN19pMnhLTjZIOWRPSmlDNTdOVnFpUWVxcU80Q1J6T2J6Q1lnQ1QxVVVBRGV3ckwxVkZJZTZYZm9FX2Ztby1aeDM?oc=5
 Feed: GoogleNews
-Category: Business
-Summary: Indianapolis-based developer Milhaus is expanding into the Canadian market with a $100 million residential rental project in Mississauga, Ontario. This venture marks the company's first real estate development outside of the United States.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
   Notes:                            
 
 --- Greater Toronto Area | Story 16 --- [not selected]  (1 source(s))
-Headline: Toronto FC in 2026: Who was worth their salary cap hit? - TFC Republic
-URL: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fZjNSMGFTU3lZS2dvVzVDU3RsRUlnYXY3ZmI0MUZsdzFROUtKM1U2U0hhRFVVcm9iUEpMQ1dlYVhjN2NaZC1DX3pGNmdKZ1hDNFFHYUFYcUJmVENqbWVMZzk3R2ZWX0E0?oc=5
+Headline: Montreal meat shop owner opens one store in Toronto and plans for another as dispute over kashrut widens - The Canadian Jewish News
+URL: https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ0V5cjJVTGVSdFkzaUJsN1B0MjVEX2p2M2VvNks5NGpmcWkxUnRxd0ZMRWJZUnNQeVpZNEJuN2tWVlVEeDNXMTVIZThUbXVqMWpRRElmWDlVQkdnUzNKbDJNNmJYeWtKZTd5LUVnMGh1Y29ROXdUVWZiNm1XR0kyaVJyRkh3T1FUaFhHOHktZFdfLWNuMjFTN08xR2txSjE4NGNWb2JkYlR6VDJRdmcxNU04Ulg3aUl2U3JaY3A2S2Q4YmNpNkVF?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- Greater Toronto Area | Story 17 --- [not selected]  (1 source(s))
+Headline: St. Michael's Choir School Christmas Concert a Beautiful Celebration of Faith and Music - Archdiocese of Toronto
+URL: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU01uZVNJVDFTcW53OWxBODJmTFRXSTBITENBanVYTl85RzFfOGxyVjhJaWF6MFdvNXRwYzd4M01XanIzVEhFSnRGV1lrY0tDVEMtSEtDLXZDaWd2aWZHalkzd183MzJ1eG1aSFBod2cyamtPOXQzSUtPZ21icXQxUjFTNVNqemVkSXgwMUpvVkg1b3ZBTzZ2WGdXV2ZwSUF5cXhBakxWWUFnYkU2QVRaejhyQzBWdzFpZGtHdktvenF3a21tYTIwbEpFVHJvaXRBSk5IQkZ0QkJhWC1UU2c?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Greater Toronto Area | Story 18 --- [✓ SELECTED]  (1 source(s))
+Headline: Toronto weekend events, transit and road closures: Dec. 18-20 - CityNews Toronto
+URL: https://news.google.com/rss/articles/CBMinwFBVV95cUxPRlJUTlBoLURfR0E1S1g3dDNaM0ZhMEJzRGFCbmp0Z0Q2d2ExTHl2NTBaeWdMRlpwWlRtNTRiZU1fRTBycW1qa0dPVVBja1ZOMG5xM2dlaVFDVnJOMXhWQ05MRDI0MmtJejFYY2I3S0ZqdjY0YkwtTGV2UlkzTEZnVEhrR2VkV3FNd0dGWWtLdDl3VHVmRGNMYzVuRzRnV00?oc=5
+Feed: GoogleNews
+Category: Local
+Summary: Toronto residents face various weekend transit adjustments and road closures from December 18 to 20. The report outlines key events and transportation disruptions affecting the city during this period.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- Greater Toronto Area | Story 19 --- [not selected]  (1 source(s))
 Headline: Toronto Zoo unveils statue honouring ‘extraordinary life’ of late orangutan, Puppe - CP24
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDVpTE1fb0lJUTVacFFWMElhQi1IQ0NHTm95S2tMTlJ1S1JpMkNJVWo4UU8xeFdnclh3QkNFVXRNY1J4aktaSU9peHJsUDhXZzRwZFdYUGtPa2hOS1pCd2JnNFZ1bnRLMjE1OGhTbTNtREZZRFRTT2pUMUE4d3JTQU5XRHVsMy1pV05GRkNIRnIxQnpaby1mdlJxMmxLQnlaR2xtaC1Yejh0YzlGbG9DOXZMcURDVnhpQ0ZtS3hySGdFQnNn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD19bXF6WjDqSLjKcg02hFC1byQ9lbQywR8Q1t3T2IcgyYhEyebHE9AYRZHpgX8R0N9GbWfjr9-gKW4wohbA5V_RS1KdTDw
 Feed: NewsAPI
@@ -159,27 +171,31 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 18 --- [not selected]  (1 source(s))
+--- Greater Toronto Area | Story 20 --- [✓ SELECTED]  (1 source(s))
 Headline: Toronto police officer charged following May collision that seriously injured 72-year-old man - CP24
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcmVKTU9VbXN1YVZ6N0VVWVZFQW5ORmNQc2FfU1dCYXhYanpLRDEwZzNUZkRzcV9tNjhvUG9HOEhSNWt1Z2dwcHR2YVpmOWk0SHR5SVN0OG1RYnBxMmNGczZZY0JhQXNqT3YtVS0teGN5MmZiTU9pbDhHNWdhcjk2S05OMDNMT0VNTHZUYkhYUERVTVhCekFyaGtVNWpMQzk3UV9rNFJXb3A3N2RZaGdyQUJoMXkzT1ZDWWFocEVvanB6aDNldzFUd2NDR2VSYWZ4NWxmeExZVQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBXeZdeixB1FvyNAHGOKSgqB9sUzZMmSFtSz2IWcP380ZoTKo2Euw9M39oaqoBhXDDu1sbMCC-ybAZy-XBUWMteOC0h1te7
 Feed: NewsAPI
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Greater Toronto Area | Story 19 --- [✓ SELECTED]  (1 source(s))
-Headline: TTC CEO Mandeep Lali’s job reference was awarded multimillion-dollar contract: sources - Toronto Star
-URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUIxUEV6MWJTUGhIVVZJekQ0NjRyRzhvcUVoUXBycXlfZTltU2o1NWZZa3VFa1NzMWUxdmR1eFFTMFAydDV1YjZKdXpSaHg2RXZMOHpCblN6eEpLbDBpeVJyZzFoRVJEZ1dlX3hRdlBqeFRrMm9VZjFjYi1aOE5nUU95QnNOb3Q4a0EwbmdSOUJRVHM3dXBSbkdrTW9FTm9veFIydnd3NWZZVlBFcUhjaFVIMklfZlU3S19UVDJZa1YtQnBwSXR2MDVUcEd2SmJ0Qy1DbW9HTnRjakFQaGxWbTA0aVhIUUxSY2dUWU9fcTk2eWVyWncxWFNVOHg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9zEtcI5uujZGRCxe35rFSEJKtBh0Vpe1TcO5lga_wgov6Ozpu1f7tuVi76COoNvAz5qs8p3cMwk_16ELDq84uiYyfi_8FrX
-Feed: NewsAPI
 Category: Local
-Summary: Toronto Transit Commission CEO Mandeep Lali faces scrutiny after sources revealed his job reference was awarded a multimillion-dollar contract. Consequently, city officials like Councillor Josh Matlow have expressed a loss of confidence in his leadership.
+Summary: A Toronto police officer has been charged by the Special Investigations Unit following a May collision in Scarborough. The crash resulted in serious injuries to a 72-year-old man.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 20 --- [not selected]  (1 source(s))
+--- Greater Toronto Area | Story 21 --- [✓ SELECTED]  (1 source(s))
+Headline: TTC CEO Mandeep Lali’s job reference was awarded multimillion-dollar contract: sources - Toronto Star
+URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUIxUEV6MWJTUGhIVVZJekQ0NjRyRzhvcUVoUXBycXlfZTltU2o1NWZZa3VFa1NzMWUxdmR1eFFTMFAydDV1YjZKdXpSaHg2RXZMOHpCblN6eEpLbDBpeVJyZzFoRVJEZ1dlX3hRdlBqeFRrMm9VZjFjYi1aOE5nUU95QnNOb3Q4a0EwbmdSOUJRVHM3dXBSbkdrTW9FTm9veFIydnd3NWZZVlBFcUhjaFVIMklfZlU3S19UVDJZa1YtQnBwSXR2MDVUcEd2SmJ0Qy1DbW9HTnRjakFQaGxWbTA0aVhIUUxSY2dUWU9fcTk2eWVyWncxWFNVOHg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9zEtcI5uujZGRCxe35rFSEJKtBh0Vpe1TcO5lga_wgov6Ozpu1f7tuVi76COoNvAz5qs8p3cMwk_16ELDq84uiYyfi_8FrX
+Feed: NewsAPI
+Category: Local
+Summary: Sources report that TTC CEO Mandeep Lali's job reference was awarded a multimillion-dollar contract by the transit agency. In response to the controversy, Toronto City Councillor Josh Matlow stated he has lost confidence in the CEO's leadership.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- Greater Toronto Area | Story 22 --- [not selected]  (1 source(s))
 Headline: Woman seriously injured after being struck by vehicle in North York - CityNews Toronto
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjZERjFJbE5hM0o0MV9LRnVSb0RnV2czNW9nOXFWaXhXTE5hUzNIdHF3MmVlUWhjNWF1TXFacUlnUGdTbVpuc2hWR2J3R0ZqT0Z6clJ4ZWtuRGNleHJwWHpKMGVRblRkU3ZCa2dsSGtqYXNSbDdodEhvM2NPS28wbTBBM1FGdExmVmdNNTA3VllfNmVvUURWSy1FeGlvZlFLa2N6em5QQThMOUU?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAwHcwicOG26L-kBRwLrqf7XjZt3SbNZlU-4IWBIgxqUjDSnW4yEsnvW6hG8EMbEfzL2E0zgTUPnTquPKn8Ck_NPr7oURzw
 Feed: NewsAPI
@@ -187,7 +203,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Greater Toronto Area | Story 21 --- [not selected]  (1 source(s))
+--- Greater Toronto Area | Story 23 --- [not selected]  (1 source(s))
 Headline: Inuit seek ‘shared path’ with Ottawa in wake of major projects bill - Toronto Star
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkYyTHpmZi10WUNZN3Fiak01LVRKRXBTT2dPeE5KV25ycTJJZHc0V0VBSUFxNG16YjBOYXphdDlIX0lwc0JTXzFxTjExLXRoN1hTbjNKT0JHVFhwdjhqZHcxTlY2WENjaXIxMm00clVVSklGZUhRYUJ6eWhIdTQ4WU02Q3FMMmFNUWdTZlVzdk5OdmRGT2kzQmJQWVUyakJnZFdDVjJCTUdqLTZOa2JLek1ISk00UngyZFE1R1lXSTQxTkdDRGYyNEd4WUkyR3ByWVFiTDNNSEF0UXhIZUtEQk5wSXEzVVFFUlZ1ZFVuWFM?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDBesW1vNNTzAQ0NlOHiIChuYi_N6F1XYDWmaIjXXgMiA1a7C6ORJRc-TDJa3kQeaAgqMGbSNIxy5EWiEWA96ywccUHHecw
 Feed: NewsAPI
@@ -199,91 +215,67 @@ Feed: NewsAPI
 CITY: Oakville
 ##################################################
 
---- Oakville | Story 1 --- [not selected]  (1 source(s))
-Headline: Oakville lowers flags through Sunday to honour Paul Martin - Oakville News
-URL: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTU0NmZlWHpDQThkVjhCSlIxODh6WVNXUkpISmNHcXZzc1pyT2JxSnJCd1MyTnRNeDU0c0xqQ20wdks0RzJlZGZfWndFREVTYTZ6UE54aF96UWw5aGN1TkxFVHd4bEVPOXo4WGRXV1h3a1FhQ3lTLS0wbjJpR0c4UnN4cnQ5Z0Z1MGhsYUhoTHBCaWF3ZDg1bjBzNXVMakRRTUlkSjVpQVFVNjA?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Oakville | Story 2 --- [✓ SELECTED]  (7 source(s))
-Headline: Moment thieves ram U-Haul truck into a jewellery store in Oakville - CTV News
-URL: https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEJzX3VvWGh6NTktMWRoelllT3pkb0pxUEl3TGV4b0VrQ3FYSE9sLTZtSUFYd3ZqZGVsQy1hT0RCSW1ESUJEemVNNzlSSEVlN0RvVTE1a2RhQkduREpwV0lXOXQ0OXZhYnpQTkgyWGtoLVhFZGJlTWVCMEZSR3otYl9uMUVKRnROMW1qZEc1bkxYV3Y0dGN3S0ZwYlY1cExVR2tmWHFZdFRxUHVTekNBazNoQ1JGZw?oc=5
+--- Oakville | Story 1 --- [✓ SELECTED]  (9 source(s))
+Headline: Footage shows person of interest in Oakville jewellery store robbery - CityNews Toronto
+URL: https://news.google.com/rss/articles/CBMingFBVV95cUxNY0pxaUpqZ3llc2FqdkU3MmNKbktPS2ZtZHdmWGU3T1cwQkp1TlR2YVJ5UUxHMG1VOFpFbTJzR1pXQVE2enNUZzZndlo3Y1JTXzNYX09rc251YjJSd1pIaEd1RXZHUDZiaG1ncFZBRWl0cXMwUWFydjRINnNhdkcxVVlJWWRpR1dvOGdDSFI5WlB6TS05YkZveGh6c25kQQ?oc=5
 Feed: GoogleNews
 Category: Local
-Summary: Thieves used a U-Haul truck to ram into a jewellery store in Oakville. The incident was captured on video, though further details regarding suspects and stolen goods were not provided.
+Summary: Halton Regional Police have released security footage showing a person of interest related to a recent jewellery store robbery in Oakville. Authorities are asking the public for assistance to help identify the suspect involved in the ongoing investigation.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 3 --- [✓ SELECTED]  (1 source(s))
+--- Oakville | Story 2 --- [✓ SELECTED]  (2 source(s))
+Headline: Halton police arrest man with knife after disturbance at Oakville high school - CHCH
+URL: https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHR3dHA5Y05FSjM3RmxQUkczMXlxY1I3dFFkeHpSdlpkbmh1c09WdGtaSWxNMXJmTkFlQzlrem5BUHJxbzBpMDZGZWRWVVEzSTQzcHdzLU9GX3hNLTVDSF9iV3lwWE1lMFlVcnNfVThpOW1HT0h0TGwwdHJWcGRBVWNzT2dRZzctZENEQmtmLUxSR3hhV2ZkMnpJODN4NzNwekp5UU9sNU8xcEpSMkE?oc=5
+Feed: GoogleNews
+Category: Local
+Summary: Halton police arrested a man carrying a knife following a disturbance at an Oakville high school. No further details regarding injuries or the motive behind the incident have been released at this time.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- Oakville | Story 3 --- [not selected]  (1 source(s))
+Headline: Oakville student grows summer project into booming cleaning business - Oakville News
+URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVExOFZPUW1oWm50SmhJWUQ5bzZiYUlJcWlLaWNzLWgwcWxUNGpwS0hvZUhSa3lIX0t6TkFMQk52VGw0ejZOOEg0M0llZXVwMU1wdVY4ZHp3bTBPb1BmOGdQam5jd29iT2NkYlZmVXhvNmp6dnhDY1BZcFdlWGZmXzdYNU8xOFk0cVNNWGxHYnRSeUZIZHJmQ2M3cWVnaEF4UkhXTW1DZVA2QXZncXlIdERSWWJfNHVW?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Oakville | Story 4 --- [not selected]  (1 source(s))
+Headline: Milton vs Oakville - FloHockey
+URL: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBeko0VXpBTl9EdWx1RS1QT0cweVk1Z2hXRmxDajBINjJya19OTjhjQmFMdGZwNjdWN0ZzaEpwamJMRGNCdjh1OUZraUs?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Oakville | Story 5 --- [✓ SELECTED]  (1 source(s))
 Headline: Nations to open new shopping experience at Oakville Place on December 18 - 🇨🇦 Grocery Business Canada
 URL: https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXA1Q1R1RVFKSWd0TDFEVGpsSXVkcy1rQnZtNllFZXZBWG01MlJrZkdlT1Jtcl9uZ1NDLTgzRlYwMXJXZEg3R3E1RGtGSnlIbGE1TWozRzh1WXdLZC11SUxKLXlyVU0zNF9uUEdNM1ozR21ISDI1M2lLNGVuLWtVR0p0QWh0S0tpSkEzUm90bHVnRlM3Z1FyWGp3cmlIazJwZVNSVExDWQ?oc=5
 Feed: GoogleNews
 Category: Business
-Summary: Nations is set to launch a new shopping experience at Oakville Place on December 18. The upcoming opening will introduce the retailer's unique grocery concept to the local community in Canada.
+Summary: Nations is scheduled to open a new grocery shopping experience at Oakville Place on December 18. The upcoming retail launch will expand the brand's presence in the Canadian market.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 4 --- [not selected]  (1 source(s))
-Headline: 2027 New Year’s Eve Events in Burlington, Milton, and Oakville - To Do Canada
-URL: https://news.google.com/rss/articles/CBMibkFVX3lxTE9OOG1kZl9mdlBOUDJ0eURVVU1uNVd5bXprNi1URTZmR0prTmNaUXk1Vk9DaE5jcmNaYVdQRWJDd0hLTlNrYnl3MFVKVHFLWHo1czYwUTBxM2o2aFlWeE9ISDNKLUN6LUZRQ0wtOGtn0gFzQVVfeXFMTUJwYXV2c0hRdUU5V3FlYUJLX0g1b0hGU19PblRrMmZ2RGl3amZiMTRlMEx0TXc3VTd6TW9YNXlrSV9QR0lORHFlNXFWMzlTcUZFd3VSVmZJQkl6SFRTa1dRN2NwTjVoY1NtZDlIUDRWd0dfSQ?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Oakville | Story 5 --- [not selected]  (1 source(s))
-Headline: Oakville hockey organizations seek training facility at Joshua’s Creek Arenas - Oakville News
-URL: https://news.google.com/rss/articles/CBMixgFBVV95cUxOM09Iay0ybTBUU1RubW1Ocy01eG5ibnlmcU9CQ01ydGVLNmlSX19wRDI0VnlJT0l0cEhHRDNjYnpBQXFtU2RIaWl3d2FwLW5QMWlueXlGNE5FZ1VpREw2a0wxV01WV09qXzgxR1VUMDgyRTNWcUhWeDVQanp4RXdFY1VsQWNxUTd5RklrX3NxczJVTmlzd1RLQ1hXRkNvZmFsVHlicE9RV3RKd2RzZW9pMW5KazR6QTVQeEVfWWY5RUZEaERHX0E?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
 --- Oakville | Story 6 --- [not selected]  (1 source(s))
-Headline: Oasis Youth Care hosts dinner for dignitaries and guests - Oakville News
-URL: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2RnSW1oeG1wNi1KRlkzY09tdWRBNFp3UksxTnI5OUlKUU1jdE9jSjBKelJSamxXS1RCRS1UTDhjUFlzTk0yVGVjMDBJc1FDMnhQVmhsWDhlTDI0d2hQXzc1UDhHdmYwMEdXUjJvbTFVRmFmQkRzQzdnb04ySlVqMFpEYWtMQzkyVTIzck5jLUV6am5EUmpFMXFZRXdyR2FoTXduaWRpYnA?oc=5
+Headline: Halton regional chair vows to make provincial mandate letter public - Oakville News
+URL: https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHRvUnN6YlZIM2R1d3FVb0NSUXJDam43cms2dHR0Nmk1UkNMc1JKNi0xRmJfajNtNDIwSU1QZWYwNEd4dXVmYW1teXM4NUxOTkIzc2I4MG9rdGlBbTcxYW53OFFIS0YyRXY2QUhnUWMyVG1VVzU1VHAzTEV4YkUyeDVmLTY2N1AtOEV5VTRNZ3ZwQldOVHB6U3FwaF9iT01JbUZIU2Rvai1MMlhYZEN0dTRPRjZ1a2s?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- Oakville | Story 7 --- [not selected]  (1 source(s))
-Headline: Oakville ranked second worst in province for living space value per dollar - Oakville News
-URL: https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0Fad0xlblFRSTVFem5JYmtuZE0yQ0wtbldHc3dGc1ZQSXRIR1lIRHhSSkhkTGFLTVBWV3E5cmI4MFd4UFlJa3VoUkxLem1ILWdBQW1MLVFzMG9Lb2xKV0QtVUtXRnFKWGZXRFJBMXNTLWtYX2JLZnJQSE1TcnVKQ2dkNmpDSzNtOHI4UHViblpwc2M1Q3k4bWR5eGkzbHlZdEwwMHA2VTlfWEdJQ0pOSnYtTVBIbGc0Zkl3dER6aWo0eDJtVEE?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Oakville | Story 8 --- [✓ SELECTED]  (1 source(s))
-Headline: It's time to have your say on Halton's 2027 budget - Oakville News
-URL: https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkQtNFZYREpaNFl0aEJQUHEyWjl6YXpSajgxMzRfWXBYdWRVVmZkeUN0eUhGMlVjM0tKZUtFdzhEV1JGU3Z0dnVZV3h6aVUtX2h2WUVaeWVrT0U3UzJNancxTTNIeHlFc3V3UXJhM0RVX0tFd1pvSGxKNTgtenBhX1NPWG1yc3dMQnB0Tg?oc=5
-Feed: GoogleNews
-Category: Local
-Summary: Halton region is inviting public feedback and participation regarding its upcoming 2027 municipal budget planning process. Residents can now share
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- Oakville | Story 9 --- [not selected]  (1 source(s))
-Headline: Stay off early-season ice as temperatures fluctuate, OPP warn - Oakville News
-URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlVNazhoWVExOG1LT1JDbTM1WXcxOXNkLWZEYUZyUEJNQTZUaHFRbHUxbW9uanZINzA3Mlpfai0wMFZHM1M5R0RqX1RiNWFUVWx1dDBZSkdWbnIwaFVOa0pjMFcwV3BDd0NQTVR6STlyTElfaVNNUGlLaXNxc29lblBmaHNRb2pxXzE3Wks2cnN1UmM5WERKM0NWUjR1VUdocFVyZ1FYTHUxOGIxOFEw?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Oakville | Story 10 --- [not selected]  (1 source(s))
 Headline: Brianne Jenner named Hamilton Havoc's first-ever captain
 URL: https://www.cbc.ca/news/canada/hamilton/brianne-jenner-inaugural-captain-hamilton-havoc-pwhl-9.7432819
 Feed: NewsAPI
@@ -291,7 +283,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 11 --- [not selected]  (1 source(s))
+--- Oakville | Story 8 --- [not selected]  (1 source(s))
 Headline: Feds, Ontario to meet with Stellantis execs in last-ditch effort to save Brampton plant
 URL: https://www.cbc.ca/news/politics/joly-ford-stellantis-brampton-unifor-meeting-9.7430142
 Feed: NewsAPI
@@ -299,7 +291,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 12 --- [not selected]  (1 source(s))
+--- Oakville | Story 9 --- [not selected]  (1 source(s))
 Headline: Toronto mayor, councillor push for AI data centre moratorium
 URL: https://mobilesyrup.com/2026/12/07/toronto-ai-data-centre-moratorium/
 Feed: NewsAPI
@@ -307,7 +299,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 13 --- [not selected]  (1 source(s))
+--- Oakville | Story 10 --- [not selected]  (1 source(s))
 Headline: The Mysterious Story Of The Oakville Blobs, The Unidentified Goo That Rained Down On Washington In 1994
 URL: https://allthatsinteresting.com/oakville-blobs
 Feed: NewsAPI
@@ -315,7 +307,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 14 --- [not selected]  (2 source(s))
+--- Oakville | Story 11 --- [not selected]  (2 source(s))
 Headline: Transgender teacher who wore huge fake boobs to work wins $20,000 payout from school bosses for breaching his human rights
 URL: https://www.dailymail.com/news/article-16321539/kerry-kayla-lemieux-discrimination-ontario-school.html
 Feed: NewsAPI
@@ -323,27 +315,31 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 15 --- [✓ SELECTED]  (1 source(s))
+--- Oakville | Story 12 --- [✓ SELECTED]  (1 source(s))
 Headline: Ford Motor Co. officially producing Super Duty trucks at Oakville, Ont. assembly plant after retool
 URL: https://www.cbc.ca/news/canada/toronto/ford-super-duty-trucks-oakville-assembly-plant-9.7429968
 Feed: NewsAPI
 Category: Business
-Summary: Ford Motor Co. has officially begun producing Super Duty trucks at its newly retooled assembly plant in Oakville, Ontario. The company aims to drive long-term growth and reinforce its ongoing commitment to Canadian manufacturing through this facility.
+Summary: Ford Motor Co. has officially begun producing Super Duty trucks at its newly retooled assembly plant in Oakville, Ontario. The company aims to drive long-term growth and reinforce its commitment to Canadian manufacturing through this facility.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 16 --- [not selected]  (2 source(s))
+--- Oakville | Story 13 --- [✓ SELECTED]  (2 source(s))
 Headline: Car used in attempted break-in at Oakville home linked to deadly Toronto home invasion: police
 URL: https://www.cbc.ca/news/canada/toronto/home-invasion-toronto-midtown-oakville-car-9.7443465
 Feed: NewsAPI
+Category: Local
+Summary: Police report that a vehicle involved in an attempted break-in at an Oakville home is linked to a deadly home invasion in Toronto. Investigators are currently examining the connection between the two incidents.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 17 --- [not selected]  (1 source(s))
+--- Oakville | Story 14 --- [not selected]  (1 source(s))
 Headline: Nancy Pelosi's husband spends just 36 minutes in jail after sentencing for summer hit-and-run
 URL: https://www.dailymail.com/news/article-16305835/paul-pelosi-jail-minutes-hit-run.html
 Feed: NewsAPI
@@ -351,7 +347,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 18 --- [not selected]  (1 source(s))
+--- Oakville | Story 15 --- [not selected]  (1 source(s))
 Headline: Algonquin Power & Utilities Corp. Announces Successful Completion of Consent Solicitations for Three Series of Subordinated Notes
 URL: https://biztoc.com/x/7011534942c32b4b
 Feed: NewsAPI
@@ -359,19 +355,15 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 19 --- [✓ SELECTED]  (1 source(s))
+--- Oakville | Story 16 --- [not selected]  (1 source(s))
 Headline: Inside the industrial effort to feed Halton and Hamilton residents amid rising food insecurity
 URL: https://www.cbc.ca/news/canada/hamilton/food-for-life-make-the-season-kind-9.7457956
 Feed: NewsAPI
-Category: Local
-Summary: Food for Life, an organization based in Burlington, Ontario, operates an industrial-scale rescue effort to redirect surplus food from various donors to residents facing food insecurity. Executive Director Karen Randell notes that communities across Halton and Hamilton are experiencing unprecedented pressure regarding access to adequate nutrition.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 20 --- [not selected]  (1 source(s))
+--- Oakville | Story 17 --- [not selected]  (1 source(s))
 Headline: Lands $464.5 Million Oakville Backing As Legal Setback Mounts
 URL: https://biztoc.com/x/0d9b6dab64ef854d
 Feed: NewsAPI
@@ -379,9 +371,17 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Oakville | Story 21 --- [not selected]  (2 source(s))
+--- Oakville | Story 18 --- [not selected]  (1 source(s))
 Headline: Harvest ETFs Announces Estimated Annual Reinvested Harvest High Income Shares ETFs Distributions for 2026
 URL: https://biztoc.com/x/fb6da70dce23c3fe
+Feed: NewsAPI
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Oakville | Story 19 --- [not selected]  (1 source(s))
+Headline: MADD Canada Welcomes Introduction of Stronger Impaired Driving Legislation in Saskatchewan
+URL: https://biztoc.com/x/c395efbf9e4e17a3
 Feed: NewsAPI
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
@@ -391,143 +391,35 @@ Feed: NewsAPI
 CITY: Toronto
 ##################################################
 
---- Toronto | Story 1 --- [not selected]  (3 source(s))
-Headline: Six Arrested, One Wanted in Project REPO, a Motor Vehicle Financing Fraud Investigation - Toronto Police Service
-URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNOE9yblZXTFFlQnpteGFuS3pObHkzUGpyWkhEbU9HYXJXc2J2ZmZPZzgzcmI5MUdIODhHTGVxcTVSYURMUkdyR1ExQTJwNTdNaHZyVm1lS2NzREJGZ2JxcUpB?oc=5
+--- Toronto | Story 1 --- [not selected]  (2 source(s))
+Headline: 15 things to do in Toronto this weekend - blogTO
+URL: https://news.google.com/rss/articles/CBMifkFVX3lxTE9SUFVoQUMzNkxDQ0N2cHI0QmNMejhEdnNOTmZvV1gwUExDUFFNWXIzS0kxcGprYXhfYVJUaEJ1NER6UWtZWkh5RzhNck1rV1A0ZFByZUhBMGZkQ2l3RkdYaVpBVHV5SzlXblJidUF0c1JKcjdtdkh2UDNyS2Fvdw?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- Toronto | Story 2 --- [✓ SELECTED]  (3 source(s))
-Headline: Toronto synagogue, U.S. Consulate shootings have 'hallmarks of Iran tradecraft,' says CSIS head - CBC
-URL: https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWhvQzR4UUh1Sk1hbVctTFdJNnhaM2V1SXpKLXkzN3JpVkVHX2RSVEpUSnVvQ25FdzJWd0ktY1ViU0ZEOVVmdElPMkFJUlpuZ1JRR1F0Z29ESHFpeEZQdGxQd0xLY0lZT3NzcVVWRmV3WXp1R005XzU2MnlERGFaeEwwWQ?oc=5
-Feed: GoogleNews
-Category: Politics
-Summary: The head of CSIS stated that recent shootings at a Toronto synagogue and the U.S. Consulate bear the hallmarks of Iranian tradecraft. Canadian intelligence is actively investigating these incidents for potential state-sponsored involvement.
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 3 --- [not selected]  (2 source(s))
-Headline: Former NHL GM rips into Toronto Maple Leafs coach over Gavin McKenna - blogTO
-URL: https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVkzWGZjR3ZSUW5hVDhMNjFPVTFGX08yVENERHQ3QWZIVUpZVC1vSUpteXU5WnVwMnFTcDF1RkhscW1ZT3JBYXl6NjRSd0g3VzNBRk44TUUxbWRwRGJKUFhtS2pLZ1M0dFplMFRzZS1SOVpNbWc0RDBSZ0FDckdUZGVlSC1zUm84am92Rw?oc=5
+--- Toronto | Story 2 --- [not selected]  (3 source(s))
+Headline: Toronto FC names Brian Priske new head coach as club looks to end playoff struggles - NOW Toronto
+URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxQV00xRmxrNVFQWGdaeVZJak5tREViQzlUNmVJRTZQOUdkWUVBOWFhZjc3eVVGeFZJY1IzczVOQk9lakVxeGtWQlRUcjc3Y2tqLVZTUVZSM0VyV0dtUnRXWlBwY3VkTWtTUVN3VkJMZFpYVDFoajNEOVp6UVNNR1lrdWlQYkw?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- Toronto | Story 4 --- [not selected]  (1 source(s))
-Headline: Toronto winter markets 2026 - https://thegreenline.to/
-URL: https://news.google.com/rss/articles/CBMickFVX3lxTFBZeXRrWjZIS2lIcFNTZ01LMWVZZlJzZUMtbjVvX1lIalZOckQ1WjRoX3VFRnFDUDMtc2RHWG95em9RbHo5dUF2TWhNcEZLc3VBa2s1REZNWU5SakZPM0t6dUZSV3Z3MUk5S0RHNzhmVVFjdw?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 5 --- [not selected]  (1 source(s))
-Headline: GAME DAY 411: Dec. 18 – Holiday Bash - Toronto Rock
-URL: https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQUVvM2FSMF85b21Mdm41c0Rma2ZXV01RV0Vrb0Y0Z1o1akVYZGcwaWUyMThOemtqRHM4XzJNR3Y0MWRNUTVlaVNHWXlPT2tsb2E3YW96WjE2d25LcDgtMlRQYVZnNXMwVjk1NS1aVQ?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 6 --- [not selected]  (1 source(s))
-Headline: Restaurants Open on December 24 in Toronto - Tastet
-URL: https://news.google.com/rss/articles/CBMiekFVX3lxTFA1QnNPYXJQdkNqQ0VMWl9ZRmNtYjk2OFppMU50eVlIeURISmxBdXhsSG5STzJPc25XdDYzTGZDUkpvYkd3LVJ3aUpYQWg4Mzg5aWtfLW5lOU5rNDZXZVZqRmdCZm1rVDdaYUsybU1VaU1nUi1XMU4xaWF3?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 7 --- [not selected]  (1 source(s))
-Headline: 2 LaGuardia air traffic controllers fired after deadly Air Canada crash - NOW Toronto
-URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjNSUDlfdk54YzNJSzhjbDFvdnFVZFF2M1lzOUMxcGw1TzJlYUxJQUlneXJldm5QVGxBZW9VSkQzZlFLV3hEZEpYQkJ3eG0wU1V5cE90RjdjcmNmYzRZX0dfeXRXVlBPNUZyZnp3VV9nVVVUZHEtWkJRcmxUZWpjSWdFNkRQVEloN1E?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 8 --- [not selected]  (1 source(s))
-Headline: Toronto FC in 2026: Who was worth their salary cap hit? - TFC Republic
-URL: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fZjNSMGFTU3lZS2dvVzVDU3RsRUlnYXY3ZmI0MUZsdzFROUtKM1U2U0hhRFVVcm9iUEpMQ1dlYVhjN2NaZC1DX3pGNmdKZ1hDNFFHYUFYcUJmVENqbWVMZzk3R2ZWX0E0?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 9 --- [not selected]  (1 source(s))
-Headline: Toronto's long-abandoned Scientology building is coming back to life - blogTO
-URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxPenNpa3VPWDM1T2ZYRjIxQUVGRGQzalFWcFNzSy1RY1dtazhoSHFOM3dydU5sYllBT25LWGJJR3ZRcDhPNGd2NXlPbVRmVUtsMnVzM2R1UlZKU1V4aVFCTXRuSThDXy1obTVIOV9uNVJ3MC1xdGpOZGVEYjlKdHZTWWp0TC0xU3o1R2RIWmZYYzY2QXJD?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 10 --- [not selected]  (1 source(s))
-Headline: Where to Celebrate New Year’s Eve in Toronto - Tastet
-URL: https://news.google.com/rss/articles/CBMif0FVX3lxTE1tSFczcGhYVW4wbGV0UUVpWjNsVTFsLTc0TWNFYXZlbmRwRC1vWVNLeXFmUkcyMXNmcGlIQWg2c0l4ODFGcUo2OHZCN29ldmtDdDZyM3lRLTlzbmJjck4xS0habmw2LW1tbHhSR2YyMUVCM0NaREUxNWRFTUkxNFk?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 11 --- [✓ SELECTED]  (1 source(s))
-Headline: Woman seriously injured after being struck by vehicle in North York - CityNews Toronto
-URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjZERjFJbE5hM0o0MV9LRnVSb0RnV2czNW9nOXFWaXhXTE5hUzNIdHF3MmVlUWhjNWF1TXFacUlnUGdTbVpuc2hWR2J3R0ZqT0Z6clJ4ZWtuRGNleHJwWHpKMGVRblRkU3ZCa2dsSGtqYXNSbDdodEhvM2NPS28wbTBBM1FGdExmVmdNNTA3VllfNmVvUURWSy1FeGlvZlFLa2N6em5QQThMOUU?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAwHcwicOG26L-kBRwLrqf7XjZt3SbNZlU-4IWBIgxqUjDSnW4yEsnvW6hG8EMbEfzL2E0zgTUPnTquPKn8Ck_NPr7oURzw
-Feed: NewsAPI
-Category: Local
-Summary: A woman sustained serious injuries after being struck by a vehicle in North York. Emergency services responded to the pedestrian collision, leaving the victim in critical condition.
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 12 --- [✓ SELECTED]  (4 source(s))
+--- Toronto | Story 3 --- [✓ SELECTED]  (4 source(s))
 Headline: Mpox outbreak declared in Toronto due to 'pretty significant' jump in cases: TPH - CBC
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMijAFBVV95cUxNa1NSX2phSGN5NzlLRUJ3ZlZuNTR5WXBRNFhGTmhIM2ROX253Z1NfbWE2Ulk5QmY2MmNOVk9MUjY1NWNmbHEyWjlWa0hLNUpSOUl6bDlXTUpqMGlweHc4YWZ5YUltVFhJalJWdmMtblg5dlNTWE5vNWwtd0h4ZUdFVWZuOXg2U3FtZjdUZQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBtXZR0mXhoCvvd1u13FeBIDf-XSQciZthhnNFNptximiIqMPsgN_wMOL6yJnx7LWIuCNjBfldjw4HLMkSPj-p2LCLwMmVX
 Feed: NewsAPI
-Category: Local
-Summary: Toronto Public Health has declared an mpox outbreak following a significant increase in local infections. Authorities are strongly urging eligible residents to get vaccinated to help control the spread of the virus.
+Category: Health
+Summary: Toronto Public Health has declared an mpox outbreak following a significant rise in
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Toronto | Story 13 --- [not selected]  (1 source(s))
-Headline: Toronto Zoo unveils statue honouring ‘extraordinary life’ of late orangutan, Puppe - CP24
-URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDVpTE1fb0lJUTVacFFWMElhQi1IQ0NHTm95S2tMTlJ1S1JpMkNJVWo4UU8xeFdnclh3QkNFVXRNY1J4aktaSU9peHJsUDhXZzRwZFdYUGtPa2hOS1pCd2JnNFZ1bnRLMjE1OGhTbTNtREZZRFRTT2pUMUE4d3JTQU5XRHVsMy1pV05GRkNIRnIxQnpaby1mdlJxMmxLQnlaR2xtaC1Yejh0YzlGbG9DOXZMcURDVnhpQ0ZtS3hySGdFQnNn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD19bXF6WjDqSLjKcg02hFC1byQ9lbQywR8Q1t3T2IcgyYhEyebHE9AYRZHpgX8R0N9GbWfjr9-gKW4wohbA5V_RS1KdTDw
-Feed: NewsAPI
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 14 --- [✓ SELECTED]  (1 source(s))
-Headline: Toronto police officer charged following May collision that seriously injured 72-year-old man - CP24
-URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcmVKTU9VbXN1YVZ6N0VVWVZFQW5ORmNQc2FfU1dCYXhYanpLRDEwZzNUZkRzcV9tNjhvUG9HOEhSNWt1Z2dwcHR2YVpmOWk0SHR5SVN0OG1RYnBxMmNGczZZY0JhQXNqT3YtVS0teGN5MmZiTU9pbDhHNWdhcjk2S05OMDNMT0VNTHZUYkhYUERVTVhCekFyaGtVNWpMQzk3UV9rNFJXb3A3N2RZaGdyQUJoMXkzT1ZDWWFocEVvanB6aDNldzFUd2NDR2VSYWZ4NWxmeExZVQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBXeZdeixB1FvyNAHGOKSgqB9sUzZMmSFtSz2IWcP380ZoTKo2Euw9M39oaqoBhXDDu1sbMCC-ybAZy-XBUWMteOC0h1te7
-Feed: NewsAPI
-Category: Local
-Summary: A Toronto police officer has been charged by the Special Investigations Unit following a vehicle collision in Scarborough last May. The crash resulted in serious injuries to a 72-year-old man.
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 15 --- [not selected]  (2 source(s))
-Headline: Toronto FC hires Priske after missing MLS playoffs for last six seasons - ESPN
-URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMigAFBVV95cUxNUms3U2Z0LWtlODl1Yjd5N3BqNnl6V1QwY2Q5MFRvRVpGTUNaZmY2RlZVaEZ2S1lYQmV6cG9EMjZkOVc3WWs3YVJCZ0F1aWZaS2JVc0Vndm5KZHhGM1p2c3lTLVloQTdMelJYenE0bmxmOXJlcjF4czJTSVFQMXpibQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9w7CvmDfCP2s91x7aFi5svrBf1WZ5KSuiLFlce18WU0OutIQV7Ukn3eDSAqGXPkC5zbIGCwwL-232HGHo6TYpYfL7FbXqMU
-Feed: NewsAPI
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 16 --- [not selected]  (2 source(s))
+--- Toronto | Story 4 --- [not selected]  (2 source(s))
 Headline: Carney won't attend Modi's Toronto stadium rally on Friday - CBC
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMibEFVX3lxTE81SVAtT2d5b20ydXo2Qml0ZklSQWhyMVBGQ3BXcFBUNW44TlpCcExUcWVXLXd4SUlfeUY4V1JkLUItUThhTkRPUnNhWHZvbmZDb0VvdXV5VkNYRXBBalpOcXdNYnB1ZGx5Mnl3OA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAzTAP6aIS3dSyXwv_fIQ-hGoTsKJ5uNPG7kF17J3WPngkPr1-yUpkad_PlPPG5uQYvSx3xSIvN0wm4vC-VzZ6J0rzH1w1T
 Feed: NewsAPI
@@ -535,19 +427,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Toronto | Story 17 --- [✓ SELECTED]  (1 source(s))
-Headline: TTC CEO Mandeep Lali’s job reference was awarded multimillion-dollar contract: sources - Toronto Star
-URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUIxUEV6MWJTUGhIVVZJekQ0NjRyRzhvcUVoUXBycXlfZTltU2o1NWZZa3VFa1NzMWUxdmR1eFFTMFAydDV1YjZKdXpSaHg2RXZMOHpCblN6eEpLbDBpeVJyZzFoRVJEZ1dlX3hRdlBqeFRrMm9VZjFjYi1aOE5nUU95QnNOb3Q4a0EwbmdSOUJRVHM3dXBSbkdrTW9FTm9veFIydnd3NWZZVlBFcUhjaFVIMklfZlU3S19UVDJZa1YtQnBwSXR2MDVUcEd2SmJ0Qy1DbW9HTnRjakFQaGxWbTA0aVhIUUxSY2dUWU9fcTk2eWVyWncxWFNVOHg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9zEtcI5uujZGRCxe35rFSEJKtBh0Vpe1TcO5lga_wgov6Ozpu1f7tuVi76COoNvAz5qs8p3cMwk_16ELDq84uiYyfi_8FrX
-Feed: NewsAPI
-Category: Local
-Summary: Sources report that a
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- Toronto | Story 18 --- [not selected]  (2 source(s))
+--- Toronto | Story 5 --- [not selected]  (2 source(s))
 Headline: Anthropic’s latest discovery is out of this world
 URL: https://www.businessinsider.com/phd-student-anthropic-claude-disovery-new-dwarf-planet-candidate-2026-12
 Feed: NewsAPI
@@ -555,7 +435,135 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
+--- Toronto | Story 6 --- [not selected]  (1 source(s))
+Headline: 1 injured in downtown Toronto stabbing; suspect sought - CityNews Toronto
+URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDFuTXdORHlMeHRFTHFnamdVNTNzNzkzdDI0cGJrWGdWZDdoU1ZlUzFic2xmTGp3S3VXaWtGTGpyNlg3SGpzWmplNE5lYVV5QTFEU0dyM05sRXQ0RTJFOUtLN0lna0FZOUdqYmJXb19Ud09rb01lOVBBMm1TMlBobjlKa2dXbFV6NFE?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 7 --- [not selected]  (1 source(s))
+Headline: 'I regret it every day': Former Raptors assistant coach reflects on decision to join Toronto - TorontoToday.ca
+URL: https://news.google.com/rss/articles/CBMimgFBVV95cUxQZTJERzZwMEFuSmlzR0lmRzlWUVpXdV9wZFZET1lRNU1hOXN5RVVibTg5Vy11bm1SY2daRUllSzNBTzREM2NSNGs2WVNKN0JtaDFKemR5Vm5SMTI1d3lYdkEyOVZlcjhnRUxpTEhGUmRPY3BDNnVwT2xfbjF5YXpwUmIwMXhwMXRCQWowbnd1ZXlDN2xJRXB1NlpB?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 8 --- [not selected]  (1 source(s))
+Headline: Missing Person, York Street and Front Street West area - Toronto Police Service
+URL: https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zLWQ4ZDVpVUxWb2lsaGRzWWc0UllfdnlxVU9kVFpfQW9GQ0JXSjFOOWx5dFlGRVdjTGlIcFR4WFFfcVFINVgtcTFFN3FlQW5rYkpiSGpmYVgwaTRjUW5zX2ZR?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 9 --- [not selected]  (1 source(s))
+Headline: GAME DAY @ Devils | Dec. 17, 2026 - NHL.com
+URL: https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdjFPcTN6d0VUYU9ocWp0NU5TVlRseVktTW5kblExc21zS2NYek1LcTF2d0Q5RWVHVnQyUjl2OE5vajk2X3p3M1RPMENNa0taOXhUS3FlMjA2SEFIMkFaUlZ6c2cxRzNBR2FEWTlDWE8?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 10 --- [not selected]  (1 source(s))
+Headline: Blue Jays History: Toronto acquires reigning NL Cy Young winner - Jays Journal
+URL: https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEJ1SXcwM2hmYmRPZGsyY0pVQ253ZHUxZm5kR1Blbnlmcy1lX0pnNkVaU3F3b2x6WTYyMGZIakFyUmdMLWladjMwTjlzQ1lvUW9JTlAtdmNmN2NCcks1a2U5UTFDRkgycTItSWtLOG9jMnd5S1JaWHM2a2pFMHl3eG1ZS3pXal9wT0ZrdEprOA?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 11 --- [not selected]  (1 source(s))
+Headline: Will Toronto see a white Christmas this year? - CP24
+URL: https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkhlN3VKNmJ6aDFWOFdOdnNzeEpCVFFpWVlSa0J2TGZCMG5aMUl2UmtBdWNxY3VFcWhGREhULU5xbi00QlEzWXdFMEotVDVzeWNwajVWU3F1c2RtUGdUWW9lek02dUp2M0c2elhuRl9oNGJlM2V4WV82bXgyQ09vcUJlM1VrZ2Nra3d1VG15dVhxdDFmLWc?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 12 --- [not selected]  (1 source(s))
+Headline: Ex-Maple Leafs coach makes honest admission about media pressure in Toronto - Yahoo Sports
+URL: https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVRaXzg1aWR3TEdUYm9aNnR2SWVPeFpjbk9xS0dSN3hSMTd2d2hlamQwLW9HN0lQRE9pX0o2cWpmYkFlZkt5NHlfcFlTUXRHcVNNeF95VVJQdlpEZWtRd19kZFJ4U1BFQ0U1ZW9pY01mM3BfY0JzTlZmYmFDNURVWkF3QWNudw?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 13 --- [not selected]  (1 source(s))
+Headline: Blue Jays’ Carson Seymour on playing in Toronto: ‘Having a whole country behind you is awesome’ - Blue Jays Nation
+URL: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd1NoMHZpS3hxX0FzdU03Q1hpMzJPZGNieWxPaWYyNnF0YVg3cDU5NkcyVGlodnJqY3h4ZHM1UE5DeTM0YWo0UnI3YVJwOGNfUGItTGVnckljbHg2T2dnQTFRcERaQVV5aXlsRXVsV0VFR28wMl9rWGM4ck9yNTVXN19pMnhLTjZIOWRPSmlDNTdOVnFpUWVxcU80Q1J6T2J6Q1lnQ1QxVVVBRGV3ckwxVkZJZTZYZm9FX2Ztby1aeDM?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 14 --- [not selected]  (1 source(s))
+Headline: Montreal meat shop owner opens one store in Toronto and plans for another as dispute over kashrut widens - The Canadian Jewish News
+URL: https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ0V5cjJVTGVSdFkzaUJsN1B0MjVEX2p2M2VvNks5NGpmcWkxUnRxd0ZMRWJZUnNQeVpZNEJuN2tWVlVEeDNXMTVIZThUbXVqMWpRRElmWDlVQkdnUzNKbDJNNmJYeWtKZTd5LUVnMGh1Y29ROXdUVWZiNm1XR0kyaVJyRkh3T1FUaFhHOHktZFdfLWNuMjFTN08xR2txSjE4NGNWb2JkYlR6VDJRdmcxNU04Ulg3aUl2U3JaY3A2S2Q4YmNpNkVF?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 15 --- [not selected]  (1 source(s))
+Headline: 6 arrested in vehicle financing scam that recruited temporary workers, international students: Toronto police - CBC
+URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxNd0lscUxrZk52c0FMQ1JYTEFTV0NWM3lvWFNrN1EzNlp2eVpoSTRGdjdsaXQ5QzB2U3JMZWlEWkNRY3NSTGtkZXJzRzgyU2lYZHJGZEE3dmY5TUp1MWZHT0VhdUFrX2daOFVGVGJXRll2aWZEbVROdENlb3dUV3hQQzNSZ3NNelFIOVRLNlRmVFBOaGJ1?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 16 --- [not selected]  (1 source(s))
+Headline: St. Michael's Choir School Christmas Concert a Beautiful Celebration of Faith and Music - Archdiocese of Toronto
+URL: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU01uZVNJVDFTcW53OWxBODJmTFRXSTBITENBanVYTl85RzFfOGxyVjhJaWF6MFdvNXRwYzd4M01XanIzVEhFSnRGV1lrY0tDVEMtSEtDLXZDaWd2aWZHalkzd183MzJ1eG1aSFBod2cyamtPOXQzSUtPZ21icXQxUjFTNVNqemVkSXgwMUpvVkg1b3ZBTzZ2WGdXV2ZwSUF5cXhBakxWWUFnYkU2QVRaejhyQzBWdzFpZGtHdktvenF3a21tYTIwbEpFVHJvaXRBSk5IQkZ0QkJhWC1UU2c?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 17 --- [not selected]  (1 source(s))
+Headline: Toronto weekend events, transit and road closures: Dec. 18-20 - CityNews Toronto
+URL: https://news.google.com/rss/articles/CBMinwFBVV95cUxPRlJUTlBoLURfR0E1S1g3dDNaM0ZhMEJzRGFCbmp0Z0Q2d2ExTHl2NTBaeWdMRlpwWlRtNTRiZU1fRTBycW1qa0dPVVBja1ZOMG5xM2dlaVFDVnJOMXhWQ05MRDI0MmtJejFYY2I3S0ZqdjY0YkwtTGV2UlkzTEZnVEhrR2VkV3FNd0dGWWtLdDl3VHVmRGNMYzVuRzRnV00?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 18 --- [not selected]  (1 source(s))
+Headline: Woman seriously injured after being struck by vehicle in North York - CityNews Toronto
+URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjZERjFJbE5hM0o0MV9LRnVSb0RnV2czNW9nOXFWaXhXTE5hUzNIdHF3MmVlUWhjNWF1TXFacUlnUGdTbVpuc2hWR2J3R0ZqT0Z6clJ4ZWtuRGNleHJwWHpKMGVRblRkU3ZCa2dsSGtqYXNSbDdodEhvM2NPS28wbTBBM1FGdExmVmdNNTA3VllfNmVvUURWSy1FeGlvZlFLa2N6em5QQThMOUU?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAwHcwicOG26L-kBRwLrqf7XjZt3SbNZlU-4IWBIgxqUjDSnW4yEsnvW6hG8EMbEfzL2E0zgTUPnTquPKn8Ck_NPr7oURzw
+Feed: NewsAPI
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
 --- Toronto | Story 19 --- [not selected]  (1 source(s))
+Headline: Toronto Zoo unveils statue honouring ‘extraordinary life’ of late orangutan, Puppe - CP24
+URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDVpTE1fb0lJUTVacFFWMElhQi1IQ0NHTm95S2tMTlJ1S1JpMkNJVWo4UU8xeFdnclh3QkNFVXRNY1J4aktaSU9peHJsUDhXZzRwZFdYUGtPa2hOS1pCd2JnNFZ1bnRLMjE1OGhTbTNtREZZRFRTT2pUMUE4d3JTQU5XRHVsMy1pV05GRkNIRnIxQnpaby1mdlJxMmxLQnlaR2xtaC1Yejh0YzlGbG9DOXZMcURDVnhpQ0ZtS3hySGdFQnNn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD19bXF6WjDqSLjKcg02hFC1byQ9lbQywR8Q1t3T2IcgyYhEyebHE9AYRZHpgX8R0N9GbWfjr9-gKW4wohbA5V_RS1KdTDw
+Feed: NewsAPI
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 20 --- [not selected]  (1 source(s))
+Headline: Toronto police officer charged following May collision that seriously injured 72-year-old man - CP24
+URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcmVKTU9VbXN1YVZ6N0VVWVZFQW5ORmNQc2FfU1dCYXhYanpLRDEwZzNUZkRzcV9tNjhvUG9HOEhSNWt1Z2dwcHR2YVpmOWk0SHR5SVN0OG1RYnBxMmNGczZZY0JhQXNqT3YtVS0teGN5MmZiTU9pbDhHNWdhcjk2S05OMDNMT0VNTHZUYkhYUERVTVhCekFyaGtVNWpMQzk3UV9rNFJXb3A3N2RZaGdyQUJoMXkzT1ZDWWFocEVvanB6aDNldzFUd2NDR2VSYWZ4NWxmeExZVQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBXeZdeixB1FvyNAHGOKSgqB9sUzZMmSFtSz2IWcP380ZoTKo2Euw9M39oaqoBhXDDu1sbMCC-ybAZy-XBUWMteOC0h1te7
+Feed: NewsAPI
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 21 --- [not selected]  (1 source(s))
+Headline: TTC CEO Mandeep Lali’s job reference was awarded multimillion-dollar contract: sources - Toronto Star
+URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVUIxUEV6MWJTUGhIVVZJekQ0NjRyRzhvcUVoUXBycXlfZTltU2o1NWZZa3VFa1NzMWUxdmR1eFFTMFAydDV1YjZKdXpSaHg2RXZMOHpCblN6eEpLbDBpeVJyZzFoRVJEZ1dlX3hRdlBqeFRrMm9VZjFjYi1aOE5nUU95QnNOb3Q4a0EwbmdSOUJRVHM3dXBSbkdrTW9FTm9veFIydnd3NWZZVlBFcUhjaFVIMklfZlU3S19UVDJZa1YtQnBwSXR2MDVUcEd2SmJ0Qy1DbW9HTnRjakFQaGxWbTA0aVhIUUxSY2dUWU9fcTk2eWVyWncxWFNVOHg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9zEtcI5uujZGRCxe35rFSEJKtBh0Vpe1TcO5lga_wgov6Ozpu1f7tuVi76COoNvAz5qs8p3cMwk_16ELDq84uiYyfi_8FrX
+Feed: NewsAPI
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Toronto | Story 22 --- [not selected]  (1 source(s))
 Headline: Inuit seek ‘shared path’ with Ottawa in wake of major projects bill - Toronto Star
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkYyTHpmZi10WUNZN3Fiak01LVRKRXBTT2dPeE5KV25ycTJJZHc0V0VBSUFxNG16YjBOYXphdDlIX0lwc0JTXzFxTjExLXRoN1hTbjNKT0JHVFhwdjhqZHcxTlY2WENjaXIxMm00clVVSklGZUhRYUJ6eWhIdTQ4WU02Q3FMMmFNUWdTZlVzdk5OdmRGT2kzQmJQWVUyakJnZFdDVjJCTUdqLTZOa2JLek1ISk00UngyZFE1R1lXSTQxTkdDRGYyNEd4WUkyR3ByWVFiTDNNSEF0UXhIZUtEQk5wSXEzVVFFUlZ1ZFVuWFM?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDBesW1vNNTzAQ0NlOHiIChuYi_N6F1XYDWmaIjXXgMiA1a7C6ORJRc-TDJa3kQeaAgqMGbSNIxy5EWiEWA96ywccUHHecw
 Feed: NewsAPI
@@ -567,19 +575,7 @@ Feed: NewsAPI
 CITY: London, Ontario
 ##################################################
 
---- London, Ontario | Story 1 --- [✓ SELECTED]  (2 source(s))
-Headline: Arrest made in 2012 slaying of London woman - London Free Press
-URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0tFQ0NfWUR5eWxSaXpySUJ1OGlaTDhQeWZvT3F5dlJFOGhHODk0a25ORXRIQ3lHUlpZSFpVRzhHaWF1M2YxVGthTTFyZVFNa2dZczJ1a0ZXeUFFR2NIcjhOR3E1WmRCM2hPanFEQnZCZFM4MTdtNnM1YzM1NnpHY3ZzU3RLbmtRVmc?oc=5
-Feed: GoogleNews
-Category: Local
-Summary: Police have made an arrest in the 2012 homicide of a woman in London. The breakthrough in the cold case comes over a decade after the initial incident occurred.
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- London, Ontario | Story 2 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 1 --- [not selected]  (2 source(s))
 Headline: The race will go on: OHL wiener dog dash to continue, despite safety concerns - CBC
 URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ2RLS2ZQQnBIeTJEOVN5OTYweXVWSkRHRFRnVTktZTZlc0V1eTRZbTFSY1RPLW90Ukl5bFR5MDh0RUFrYVcxaXdvczlodE5lSEtXbjlnbkd1TUxHcnltMWFrYUJlUm5FU284VndFOTFxZUxMRlJOMngtcDF1YnF5eVJxTXBDMEJ5dlE?oc=5
 Feed: GoogleNews
@@ -587,87 +583,119 @@ Feed: GoogleNews
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 3 --- [not selected]  (1 source(s))
-Headline: London Symposium video: Who gets gold miners’ cash? - The Northern Miner
-URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3hVWHlHaThTblJIMzl1MW81dV85X3N4NWwyS0pwMG1PaThvYnpuVlYyUENWMWpYdmI3bnZtZ3RpUERrQU5mamE1Q3lsSi1HWDBLY19QaWxVRm0yRHdUSl81d0JERWNfY1hMM0FSSmt2bTFiQTJkSktucldHLXJ1LTk4T2pjU1BZZWU3ZEM1N0I0UFRFNDdLTzB5Zms?oc=5
+--- London, Ontario | Story 2 --- [not selected]  (4 source(s))
+Headline: Mexican police capture man wanted in 2012 murder of Ontario woman - insauga.com
+URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1lpYy1xeWVOQjBtUW1RcjBMdzBtVkk4Ui1lZWRocDdZeF9TT2lBdnctY1kwaG5SelVaSE9wQ2hPdlMtMzU5M0t2MHNXUE5maVppWGJJcDBtaE5XQldETEFxRERUSDFTNGdYLVE2TEx0RWxvQkI0UGpucVZsOXBHYVFKbWJKcUg3aEhmRTljMGYyb0hv?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 4 --- [not selected]  (2 source(s))
-Headline: UFC RETURNS TO LONDON FOR AN ELECTRIC NIGHT AT THE O2 ON MARCH 20 - UFC.com
-URL: https://news.google.com/rss/articles/CBMiekFVX3lxTE1LZXdSeUFsRi1PYWp2SGxUOC1zVVVkSzNQd1FOaFJYTGd0TnU2WnBHQ1RYZHFjN1AxN0EwUy1TdHpfTVQ4VHZWTS1SOUplaW80ODVyY3k1ZFFIZi1hbERxeEtPX0owTjhxQ3RBekgwbWtLazBvcFYwQ05n?oc=5
+--- London, Ontario | Story 3 --- [✓ SELECTED]  (3 source(s))
+Headline: London, Ont., police solve 1968 murder of teenager Jackie Dunleavy using genetic genealogy
+URL: https://www.cbc.ca/news/canada/london/jackie-dunleavy-murder-case-solved-dna-9.7432089
+Feed: NewsAPI
+Category: Other
+Summary: CATEGORY:
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- London, Ontario | Story 4 --- [not selected]  (1 source(s))
+Headline: Western University student mourns roommate killed in London house fire - London Free Press
+URL: https://news.google.com/rss/articles/CBMid0FVX3lxTE9rQ1RsZkhGS3VJYy1jc1dVdjU1TmlGTWMtN3I4Ymd3VE9PTUdVYXRQRmgxVnF6VjdrdjEtYUJ2TzBfZVBCWHB3cGd3d1ZOaW5SdW1DMDVzdm1rMlV4bTR2SUFRcHJmeElpX29aM241XzhPS1ZZRlpB?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 5 --- [not selected]  (1 source(s))
-Headline: Director, 19, puts final touches on feature film shot in, around London - London Free Press
-URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxPQnlKZE1lSnUtQUp5QmVWYml1LWZEUVZucjRPVkpyTnR5N1VBMl9NbEdRdkZ3aGU3WWFvTkxfMlF2bFdxRldlX094TTZqVUdnV3htUF80SHJqaHhtTHp4MFd1bkROMnpLaEwwQnNzbXBTV2FoRjZ6VnNKRG5UUXJidDBFOEFZT3NxQlFKNnFudjFvemlNMEI4STU4SS1KQUFzc3lOVzBHUEZZeGdC?oc=5
-Feed: GoogleNews
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Notes:                            
-
---- London, Ontario | Story 6 --- [not selected]  (2 source(s))
+--- London, Ontario | Story 5 --- [✓ SELECTED]  (1 source(s))
 Headline: London police officer suspended with pay after being criminally charged by OPP - CTV News
 URL: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOakI4MGtwbXFzdk5aNnRDMUVsNGY5OEJOeFFrdmpyUm05eW1rRDNtZnJhMFpZcFN1c0tWQWwxVW9GalNjeEE2WXlRTlJYNGVMNVZWNktxSllnQW91cTQ0SEljb0NOVFRDNEg2R0Y4MjBDcXhZazZJRm5jRVNsQTNQOGZJNno0NlFtQWJySzY1d0JqbHZHei1qLVMyMkpnd0RpbklJWV9mTTNnREI2MWExTmF6WTBOMVpR?oc=5
+Feed: GoogleNews
+Category: Local
+Summary: A London police officer has been suspended with pay following criminal charges filed by the Ontario Provincial Police. The specific details regarding the charges and the identity of the officer have not been publicly detailed in the report.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- London, Ontario | Story 6 --- [not selected]  (1 source(s))
+Headline: Equipment manager’s pep talk fires up London Knights players: ‘Heart-to-heart’ - London Free Press
+URL: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXlKczVCejlMMk40bWpqa3haSHI5UXd3UC1uczNSV19CSVA3c2IwaXQxaTFQczNCQm0zbjBBVTNQQ1NqZW1JaXBLbUxDbWFEVmp6QlAyM0xSamtJbUNxRTJZZkFOeEM1M01pN05Fc0hobzZkZ05Da0FDZEN3TXNsN1FVQnpvbXdDSXZNSWQtWUNtYUR4bWlfeDU5WWR4dnJIN3I0cE1PZGE4b19pcHdOVHhGY0kwRVpwT2U5eWc4WlVqUQ?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- London, Ontario | Story 7 --- [not selected]  (1 source(s))
-Headline: Smoke visible as London firefighters battle Dundas Street blaze - CTV News
-URL: https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGhJRGIwaGtsbDRUUFhzRENrbGtCS3hoQ29FaDJPZzY5M1VNQVlhNi0wVXVtelQwVlFmanBfeWF0MWFfWjJ5UGdBN0tWWjY3YjFJVURCYVgxeklXWVIzV0hxNlZ2TjNPZmFRdjhIdzVZcEtBQ0NkOW50ZnVRbFM2NFhMOTNnT2FUZndtYXVHZFp4VjYzVUlMeE1mamZraFd3ZkEyQw?oc=5
+Headline: Videos: Medals Won at London 2012 Olympics - Vancouver Sun
+URL: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbTBmUTV1TzJwd3lBcUEzeUpWbkI3enNSMkE3V1BKNTNrcXpBUGNyVGExcjFmeXJfTkw2eTVKdmhUcDg0TjhEZkE0S1dZblA2Q2JTcXp6cmhtLXJaREtGWjZDSkdGdGZLdHZsYVlibmhBSFNLTUxZbUxGQkR6WWE5aDBpVU1Ecm9X?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 8 --- [✓ SELECTED]  (2 source(s))
-Headline: University student dead after London house fire - London Free Press
-URL: https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZLWlJdGdqTE8xWlllVE1hektybkxhX0JfTlVzMWJFeU5VQlhjQUZRTnJ4bThYczdocWV5VUhhZmVNTnY1a1BiQ0xWSXlUejViY2hnbGRibzRZOG1LV2MtdUFQcEdhUUtTcEtPOU93?oc=5
+--- London, Ontario | Story 8 --- [not selected]  (1 source(s))
+Headline: Saudi defense minister arrives in London on official visit - Arab News
+URL: https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1U2VExsZVdVTUpYa0JOUHFVR2M5WHB2QzR3bXJUMzc3T0RCcXJ4aXBXTTFqX3dIRFpHc2hJbjBqSFV6bVlzS0V2ZUdGeTBwemRTdGJUYk5PRzgzSkR5YTV1b2M3VEdQZV9GUlNGamVZR3dJYW0xWjFwcEpCN2VfY2NuSmZ0a3RnUXBQVGk0V29jMjdSOVdzb0RpNnBxYURUTzFEYzBmQQ?oc=5
 Feed: GoogleNews
-Category: Local
-Summary: A university student has tragically died following a house fire in London. Local authorities and emergency services responded to the fatal residential incident.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
   Notes:                            
 
 --- London, Ontario | Story 9 --- [not selected]  (1 source(s))
-Headline: Good bye fall, hello winter: Snow squall warning for London region - London Free Press
-URL: https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3pBeF9BRGJseHVldEdOcW9BNlpIWkJNVHdRdjEwU2JlOUIyVmVxai1weUZSTFlJTTVzcnpiRFZncUZ6MU5uVGlIbHVrSnF1SUE3VF81R1dSS1d6T3hmSEhaR0g0ZmtielZVVWItN0JKS0RCRC1Gck83VnBkQVVUX2lOUHprVTZRTGdfMlNwanR0THFw?oc=5
+Headline: Replay: Home - 2026 Listowel vs London | Dec 16 @ 6 PM - FloHockey
+URL: https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWthVE1KeWh3UFZFQWpreElQLUh3cWY0aVI1WFVjY1J6dFVXU3plaEE3QklTTThobEpXdU5CakMwSi1mMTZKeW04NmVETHdwYTV3WHZIcGZ2QjZDaFk3UTdmcDcyenIwMGpCY0xOZkswU0ZFdTBCVFp4ellNMXdGVzBGQlFNaTBsTVV6ZFlPTDQ?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- London, Ontario | Story 10 --- [not selected]  (1 source(s))
-Headline: Two children dead after two-vehicle crash in Huron East - CTV News
-URL: https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3NVY0prNXB3VUg4NzdsV09iYUhFMUNDS0FKOUVQSG5qdUlJYUNsbGM5akt4V0JGenNDSGM0YU5hN2FRQ2RxSWtLR3B1cERpNGZqaUcxN1AtMTYzNTItRmxTRzJhTXU2ZEZCSVF2eUtubTZ5Ti1NblREVDB3MmhzMkdEdi0zNmZHVEZnYVJGWkhjdEIyeGlPcVRB?oc=5
+Headline: Warpaint London shares fall 15% on profit warning - Proactive financial news
+URL: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGVvOF9DT05LVkc5U0V4ZmlWZDhtRmhRLXFhQktZQmdDNDN5VnkzZmE0U1pZZ0NKUnRaTG5XUHpwcmM5TDF2MkItclVaUjhTUW5hWXNROHJHdlZSaDN0WmxuMkdKeHJ5cjl2S0pLcVpxaWFwdk5lX3hPQVRQSmpoSmEzSmZvc2hQWXZhN3BGVnpwQzVOSG9scmgwY05saFV2bVlRY0FGbDFWZmdYcV9xcmtEWTZZWWRleEhn?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 11 --- [✓ SELECTED]  (1 source(s))
-Headline: City council votes to rejig proposed rat crackdown program, bar use of poison - London Free Press
-URL: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcklOR21RTUNzZnREX1hyQy1JaURkRzBjeDB4TnczSXFjeDVWUEY1alo4VkN3blMxaEZoQVlzd01rdW1EMWpQS09Wa3lNSEF4cjhOenUtNWVBMktxR2lZcjcxM2NGb3N0LTZyZVhEck5GQ1hHX3BJX2wyZUdRTGx0d3FLb3hZQ1dRTVpldkJzTTFWVlZvTVZMVUVsZTBBaW90WHR6anRNZEpDNHkxcEZUSUJ2VnJZZ051djJF?oc=5
+--- London, Ontario | Story 11 --- [not selected]  (1 source(s))
+Headline: Peter Thiel’s fund makes rare UK bet on $15m London AI start-up - The Times
+URL: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0RMZENMcEZnN0M2X3pRYkFVWUxsTDB2QXVROFpwczY5ZDhqOTc2bnhSS3BxSTgyd0oxQjNoaXRBTGs2bEJYaUtsWGVqMkdDS3AtRjBGeUJzRmVhNkxsbUJDRTlSanFGWThYZ2x1cHZyT0FHU3VDLXVsLTltV3pHeVVYcEZHRTRDLXNUZURrT0NBVjYwWTlILThLeHhvTmhmNG9lb0JuSGIxUV9SSFJwME9IMnh0aGliU3lZ?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- London, Ontario | Story 12 --- [✓ SELECTED]  (1 source(s))
+Headline: Light snowfall could make roads slick Thursday - CTV News
+URL: https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDN5R1hjaEpPQTVubjVwY3h3VkNSRGYycGU1VkN3RmMxNWlXVjE5OVMzRDFqUEw0WUlaRzNTNm9jNzB0eDZOcTMzemk1U0xhSHlobDZJM0FQT3pPSE04Sy1mblZHbk9HamkxdGw3VHZrandDZE1Dc2RWUnp0MHUzWFpOdUxRVnFYZXVQYUdB?oc=5
 Feed: GoogleNews
 Category: Local
-Summary: London city council voted to revise its proposed rat control program. The updated initiative explicitly bans the use of poison in addressing the rodent issue.
+Summary: A light snowfall is expected to occur on Thursday, which may cause slippery road conditions. Drivers are advised to exercise caution during their morning commutes.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 12 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 13 --- [✓ SELECTED]  (1 source(s))
+Headline: City moves to demolish Dundas Street building where woman died in July fire - CBC
+URL: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWdZR055dG9DN3RRdkNnQnNKTmhrcTIyR2RRcjY5czhGQWJVOXBhSEV2Yk1uX1VBdEdWaktCT3F0eFl1Y1NJME51c2xFcWZkQ25uU2FpRHJIQ2ZzaG9KM1JtVmF5SnNtTHFwc2hkWmxWNkh0cmJ2NlVkYl9zSGtFQkZfV3JaZ1JLYjhnbDEzaU1zRUFFXzE3MnlXMFA2eF9zQnN6RlM2SDMzWlNxVzAzVmlMa0dTWnpObDNTUmJoTnM?oc=5
+Feed: GoogleNews
+Category: Local
+Summary: The city is proceeding with the demolition of a Dundas Street building following a fatal fire in July that resulted in a woman's death. Officials are taking this action to address safety concerns at the site.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- London, Ontario | Story 14 --- [not selected]  (1 source(s))
 Headline: Adéla Announces 2027 World Tour
 URL: https://pitchfork.com/story/adela-announces-2027-world-tour/
 Feed: NewsAPI
@@ -675,7 +703,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 13 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 15 --- [not selected]  (1 source(s))
 Headline: Hurray for the Riff Raff Plots 2027 Tour
 URL: https://pitchfork.com/story/hurray-for-the-riff-raff-plots-2027-tour/
 Feed: NewsAPI
@@ -683,7 +711,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 14 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 16 --- [not selected]  (1 source(s))
 Headline: Dezeen Awards 2026 interiors project of the year announced
 URL: https://www.dezeen.com/2026/11/16/dezeen-awards-2026-interiors-project-of-the-year-announced/
 Feed: NewsAPI
@@ -691,7 +719,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 15 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 17 --- [not selected]  (1 source(s))
 Headline: Author Correction: Reference genomes and fossils revise bat family phylogeny and biogeography
 URL: https://www.nature.com/articles/s41586-026-11403-9
 Feed: NewsAPI
@@ -699,7 +727,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 16 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 18 --- [not selected]  (1 source(s))
 Headline: Slayyyter Announces the Wor$t Man in the World Tour
 URL: https://pitchfork.com/story/slayyyter-announces-the-wordollart-man-in-the-world-tour/
 Feed: NewsAPI
@@ -707,19 +735,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 17 --- [✓ SELECTED]  (4 source(s))
-Headline: London, Ont., police solve 1968 murder of teenager Jackie Dunleavy using genetic genealogy
-URL: https://www.cbc.ca/news/canada/london/jackie-dunleavy-murder-case-solved-dna-9.7432089
-Feed: NewsAPI
-Category: Local
-Summary: London, Ontario police have successfully solved the 1968 cold case murder of teenager Jackie Dunleavy using modern genetic genealogy techniques. Dunleavy was originally found strangled just blocks from where she vanished following her shift at a local convenience store.
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- London, Ontario | Story 18 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 19 --- [not selected]  (1 source(s))
 Headline: Empathy for the End Times: On Climate Disaster & the Apocalypse
 URL: https://goodmenproject.com/featured-content/empathy-for-the-end-times-on-climate-disaster-the-apocalypse/
 Feed: NewsAPI
@@ -727,7 +743,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 19 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 20 --- [not selected]  (1 source(s))
 Headline: First Evidence of Neutrino Absorption on Argon Using $^{8}\mathrm{B}$ Solar Neutrinos in DEAP-3600
 URL: https://link.aps.org/doi/10.1103/ss4t-vqxr
 Feed: NewsAPI
@@ -735,7 +751,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 20 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 21 --- [not selected]  (1 source(s))
 Headline: 'Crypto King' Aiden Pleterski testifies about escape attempt during alleged kidnapping
 URL: https://www.cbc.ca/news/canada/toronto/crypto-king-aiden-pleterski-escape-attempt-9.7424448
 Feed: NewsAPI
@@ -743,7 +759,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 21 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 22 --- [not selected]  (1 source(s))
 Headline: John Wayne Airport to Be Renamed After Vote (Unless Trump Blocks It)
 URL: https://www.thehollywoodgossip.com/john-wayne-airport-renamed-racism-homophobia/
 Feed: NewsAPI
@@ -751,7 +767,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 22 --- [not selected]  (1 source(s))
+--- London, Ontario | Story 23 --- [not selected]  (1 source(s))
 Headline: Guest post: 20 years later, reflections on the retracted Lancet case report about codeine use and breastfeeding
 URL: https://retractionwatch.com/2026/11/24/guest-post-parvaz-madadi-reflections-lancet-case-report-codeine-breastfeeding/
 Feed: NewsAPI
@@ -759,12 +775,12 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- London, Ontario | Story 23 --- [✓ SELECTED]  (1 source(s))
+--- London, Ontario | Story 24 --- [✓ SELECTED]  (1 source(s))
 Headline: Vehicle crashes into University Hospital, roads closed in area - CTV News
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiogFBVV95cUxNS25WbUR4aGNDcGVBUFk0RzA1ekFfejRGcW90c2tLaTktSy1NVnFSRVpXVDI0ODBzYWhmYUtyUzhWbVFTdmowSDlBNWR6OHdYVnYzZUNGaW1wa1NneFB5cVZMTTg1WEV1R1pZN0xTeFhya1BkdnI1Q0tDdDZmbl9vdUdKdjR6djhobFBDMEJBYm42amE0YUFwZWxkU1p6MGV4WVE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBbi8gZM6GjvTMW2QlqtYaSCwC5WBWOoMS_sKGVYtGLa33TntLTl7PD6Bar9LZH249SZbc0W6iIgkyiPw5jG8CG0TnS5xNl
 Feed: NewsAPI
 Category: Local
-Summary: A vehicle crashed into the lobby of University Hospital in London, Ontario, resulting in at least five injuries. Emergency services responded to the scene, leading to road closures in the surrounding area.
+Summary: A vehicle crashed into the lobby of University Hospital in London, Ontario, resulting in at least five injuries. Emergency services responded to the scene, and surrounding roads were temporarily closed to the public.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
@@ -775,19 +791,23 @@ Summary: A vehicle crashed into the lobby of University Hospital in London, Onta
 CITY: Brampton
 ##################################################
 
---- Brampton | Story 1 --- [✓ SELECTED]  (4 source(s))
-Headline: Two Brampton residents accused of $160G employee benefits scheme - Toronto Sun
-URL: https://news.google.com/rss/articles/CBMimwFBVV95cUxPTFN1VjR6RnFSaEduOUY2ZTBhNThjZTNvSFdoYXFRdFVROVkwSG9QWXlTRjk1UDdrT0J5Q0M4QW5RbXlBN3lxYXdGc3pVM2NqNWxsQXNuUWVUeDRYVjdTY0h0QzFwRVNPSE8xaXNuVFJUcGJ5b0tHXzdqMl9zZEZEdnF0MWUxaFRQSkI0UlpPWUhqUnVIZHZISEJ4VQ?oc=5
+--- Brampton | Story 1 --- [not selected]  (2 source(s))
+Headline: Brampton man facing more than 30 charges following tip about possibly impaired driver in Waterloo - CTV News
+URL: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdU54REVfYmV2VGlUNVZlU0M2a3NybS1nTmxuS1MtaUg1aEVTang2TnhwZHFBajdGREVFSnlyV01iZFljMnBFYVU5eUNndXhMaTZMSzIxSUNHNDA0dlBPQ29pRHk0eVZhQjdnV05iQ1FyckwybFk0LUZiNGNOZkR3WXhud3NTOVBtWEtTT1V1S2I2TWlwREVQY1RCNnVlbUY4LWhpQk1UTVlqV0hRbTJPVElTakZzMDJNTi1SZlRHbGlDUGxOai03a2ZoMGllakhLWlo4dmpB?oc=5
 Feed: GoogleNews
-Category: Local
-Summary: Two residents from Brampton have been charged in connection with an alleged employee benefits fraud scheme totaling $160,0
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
   Notes:                            
 
---- Brampton | Story 2 --- [not selected]  (2 source(s))
+--- Brampton | Story 2 --- [not selected]  (13 source(s))
+Headline: Canadians sour on $477M Stellantis deal; just 12% call it worthwhile - Automotive News
+URL: https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGpkWXI5b0JwblliVmZFVlY3SXdrOXJ0STg3NGF3b1d0VjFpdDR1Mm5Qa0lFYi0xOGRCclp6QmZ1V0Zkb0dQLXAxdDFpUXhlZ0FvRXc1SGxGbjZtUlBFbHFnS1lHeEpmT2xmQ1FOSUFQUnB2dm5PMmlEaHFTMmVYcTBibUs0V0tZNEZZTFRzejN3WHFsS3VN?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Brampton | Story 3 --- [not selected]  (2 source(s))
 Headline: No charges in Ontario crash that killed 5 siblings in June
 URL: https://www.cbc.ca/news/canada/kitchener-waterloo/mapletown-township-ontario-crash-family-members-killed-june-9.7451542
 Feed: NewsAPI
@@ -795,67 +815,71 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- Brampton | Story 3 --- [not selected]  (13 source(s))
-Headline: Canadians sour on $477M Stellantis deal, as just 12% call it worthwhile - Automotive News
-URL: https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGpkWXI5b0JwblliVmZFVlY3SXdrOXJ0STg3NGF3b1d0VjFpdDR1Mm5Qa0lFYi0xOGRCclp6QmZ1V0Zkb0dQLXAxdDFpUXhlZ0FvRXc1SGxGbjZtUlBFbHFnS1lHeEpmT2xmQ1FOSUFQUnB2dm5PMmlEaHFTMmVYcTBibUs0V0tZNEZZTFRzejN3WHFsS3VN?oc=5
+--- Brampton | Story 4 --- [not selected]  (1 source(s))
+Headline: Peel Region 2027 New Year’s Eve – Brampton, and Mississauga - To Do Canada
+URL: https://news.google.com/rss/articles/CBMieEFVX3lxTE9CbTNQVDVqTFdKbTJsYTd1TTFaaEJHdjRWOWhKWkhHRFJrdXV5RUh2YUxBV2RHVk1kVTZjTlI4MkVsaGxGNi00SWRQVHBzSXZraXFLeGxaOTF0SENYX1pnYnBsU1dNVVExb0l3SjE4V1Y2dHUyaEVybtIBfkFVX3lxTE1ERUlVb0hTUlA2dVJHcUxEc0VGVURyUGtvMTBhYVFNZF9OUUVVX25YaGFPWXRqOEpmRFFlYnJveUFkZkFuQlBCay12bVlINmhWM21FWVNXZmh5R3l5QjhvV0FGQ2Qyb3JNbUlFTXJaOUtGSm1JRktRSkwtMUpIdw?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
-  Notes:                            
-
---- Brampton | Story 4 --- [✓ SELECTED]  (1 source(s))
-Headline: New school route coming under transit changes in Brampton - insauga.com
-URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxNUHE1SG5JYzJZYmp6SWtHWV9QU0s0QkxfM3ItWXFMc1YzUXJoTjVkU1pWRkoyY1VHU01JQzc1MVJRamltZ1NUNWMwWE5rcEw2SFJSbXg0dGpCc0xodVEzVDNva0NhZDh6akJ1WGRScFUzV3ZyV1lfZTBUZTVvbzZoWGdJUmxnWTczLUE?oc=5
-Feed: GoogleNews
-Category: Local
-Summary: Brampton is introducing a new school transit route as part of upcoming public transportation adjustments. The service changes aim to improve commute options for students in the local area.
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
   Notes:                            
 
 --- Brampton | Story 5 --- [not selected]  (1 source(s))
-Headline: Is Brampton's North Park Sobeys becoming a FreshCo? - Brampton Guardian
-URL: https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkNwQWNIODNfaS12czdRMzVvbmNhdlF5Nm55VzVVZ2ZSTldORGo4YzdHS1FOcmp1X0FmcTQ4c2NrS3pMamxBYlZrUHJSY2EwcWRERDI0R2dmdU00RDV5NVpMZ0pac2dncUJKMUJKOFJvbjJqdTdqZmFxU3NHOFlHU05iUmZIWE15UzlRY1J5cFE0ZkdfWjcwZ2stME5qckw5SktEU2RHd0xrekdTNFFlQ1ZIRVM3Y2ttQ1ZpWjdyVEtmcmpT?oc=5
+Headline: Fentanyl, cocaine and loaded gun seized as Brampton teen faces charges on Manitoulin Island - insauga.com
+URL: https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1JWS1lZbnkzdGg0UXMydFNuLTVRalNEQlE3UE5oOUN3LTF0OW5EclZnOG1TX0ZWczUxb281bkxJUTJMS05XSmIyYWJjNWlNTDRxRE5qN2VNdWd2YTlSWS1lNTFJNUU5bFA2QmYtOFk4YkVBbndLYU1GelpsQWdPSWYzZzBjNXhwQjN1RlYzZ0xZUjdNOE9GZ2ZqWFloMzFKZnc5VU9yVnVCbnpBNHVuNzFxZWRRZw?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
 --- Brampton | Story 6 --- [not selected]  (1 source(s))
-Headline: Brampton’s first tall mass timber residential build rises fast and quietly - constructconnect.com
-URL: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQVlLa2NudEFIVlZoc3JMalhmd3Z6aDFJTWVHdFh6bzAwUWM0eTJENl82QmRDUFN2TW5STWtVQktieUswZ0JWYURfOWFya1E5aU91UkY4QmFTeng0dzM5YVYyTmNYc05DNkI2XzBFcExwUzM5U043bkVEVkhiVFJUTE5yMVUxMjRJUEluMWtJdUF1WjdYSkt3akswQXpGS1Q3RW5jOGtRSmx6SkotcmVrQi1WN1VKanhoUGx4cDY3c2ltQWNIa1ZCbEdXcGsxSEs1?oc=5
+Headline: Events this weekend in Brampton from Dec. 18 to Dec. 20 - Brampton Guardian
+URL: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNmo2aXFBT3JpOENvb19IZU1uSHo1blJFSHBOcnVxUVdhUXg4aDM0N2NscDczbzVieE0tbXVfN0JsTkp5SGxZczA4UFNuTGQ2LWRLM2lSVmstdUZTWTR5cy1jVUxoSHE4Y2lfajJ1YnoxM2pvUEl1T0F0QWpYSkJyTmEtdWI2eVdlb3h4ZGFmYW1iTmNvVWlMVkl4Z0EycmRkSllrZDNzTUQ1YklQU2hvY0I0Z1FqWGRkU1pPNVgweEFCSFZIYlFPcUJHbzVOcjBscHJEOHBnU21zX194akU1Zw?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- Brampton | Story 7 --- [not selected]  (1 source(s))
-Headline: Richmond Hill Drop-In Skating & Swimming / Brampton Wards 9 & 10 Family Santa Initiative - CP24
-URL: https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3RMOTBaU0hyXy1lcnRkTVQtbnBfdkRQeUZlWGE0RmVnU2l4bDlza21LQWVZSkNSbXdrOGVVVmJoS19JcWJFMFJaSGtOVTAxRDhSYnBwd1ItaGEyWTNiM1hpM3h4NUVJNXh5TlVlaDdGVXZfOGZCWnkzOGQzczVUbDNTdUxqV0xxc3FhaUtia0NYUmZCbXVLRXZ3VGNITWwzdGx3T3pIS25nZVZWbllOZV9wcnFOcFpuMWlwQ0p3?oc=5
+--- Brampton | Story 7 --- [✓ SELECTED]  (1 source(s))
+Headline: Project Vacancy: 40 Stolen Vehicles Recovered and the Work to Stop Auto Theft - councillorsantos.ca
+URL: https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xNEJ3U0hhRXR5QWdSa2gyVzBsaGMwQUp0M19rOUI0SWtxVGN1WmxJVGsxZkdJMXNENGMzdWxxRVRiTjdIM3htUkFCMHFuOUF6alNXQk1vcw?oc=5
 Feed: GoogleNews
+Category: Local
+Summary: Local authorities successfully recovered forty
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
   Notes:                            
 
 --- Brampton | Story 8 --- [not selected]  (1 source(s))
-Headline: Urban Infrastructure Group Meets with the City of Brampton Economic Development Office on Construction Robotics - The Globe and Mail
-URL: https://news.google.com/rss/articles/CBMinAJBVV95cUxOQ3FJSzR5UU14dnZBQVNiZFgwQnpLaEtEQkFveFA5SWVaZHcwWkJxd1phNVBCcUJtdEFFc24tdXo5UVhhdFkwNjByU3JjR3BYMy12LWduaV9Cc0Y2UExNY0hxRW84QklONEFNUzF0NE9MbUZvQ2pOWm1IX2F6WENfRk9QR0VjeXJrS1loRHJibm5DUlBiQWJOWGNmc1lWVHJkc2hySEhNZzBpdEFDU0xLYzd5VWtEOW1ySWhmYURnOEtmUkRZR2w0NWlRWkFHRUxlRXl5MVFVVXplZDllVkJOQXhQQk5xVExRNHZQcndIOGlHd0k2aDFIX3plU0tmUmRKak02VmhhWTl3NGY4R1M5N00xUTBNblA1SmRURA?oc=5
+Headline: A GTA dental clinic employee and patient allegedly co-scammed $160,000 in fraudulent insurance payments - Toronto Life
+URL: https://news.google.com/rss/articles/CBMiywFBVV95cUxNQXlpa3ZfSzhydTJ5X3liaWN5ZHFHR1JVSjlWdEpPYXkwQkx6UW1LUXc1RElpekZ6VWFnV3hGSF9zQmdfTHRHSnZBRXdoaTJLVFhfMGl5a1M4T3dvcHpWWndpVGU2TU95b0pvMGFTYk5SdC0yaU44WUxIXzVvNDlHRUVLME90czRBQXhWUFM0OGZFVTFpZU5NUkxOLUg4dEpOUGVwSEVkNFhmS2ptV0R4Qm15OTVBTVNKOHFtZXVhbXN0QXdleEF1bnowUQ?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- Brampton | Story 9 --- [not selected]  (1 source(s))
-Headline: Alleged $7.2M fraud leads to arrests in Toronto, Mississauga and Brampton - insauga.com
-URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNNElIbUhlbTZIMlRUZ2dyMkhIa3FsUHdqSjFCX0pveHZDaG92WFZyMENLSWk3dlRvdzI2cmViX1Zpb2hTU0x4WGNfaURHSHBQYXFBZUtMeDktMEhGNzkwdmRPUFhsbWN4XzQ2RGlhUC1aR0RxX2Z5dS1EYkc2TS1ZekNiR3U3bURRVUtHVGNXbVIwczJzUXlnX2tLVVg?oc=5
+--- Brampton | Story 9 --- [✓ SELECTED]  (1 source(s))
+Headline: Downtown Brampton businesses face 225 per cent parking fee hike as councillors reconsider plan - insauga.com
+URL: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLWNBSEtfM2hySmFDZzBHV0VlaFphQkxlWEVua2RpRVNSSnlaNjd2VXdHbUZjcjBGMnY5RGhJRUJ0R2lrYjVfVnBCYlpPZzBBWW9rbWg5eDdPTEg2X25FY3BuaHQwMzFOajBZV0cwb1dIeDQ2dlc0STJlcHJMdTVYMTE5dU5mYWhPb1lXMllCUWVVY21DMWFBNWh5RzhQOEM5SUtLcjdycERjeVNqRkF2b1hGTmhoMVR2OXZV?oc=5
 Feed: GoogleNews
+Category: Local
+Summary: Downtown Brampton businesses are facing a proposed 225 percent increase in parking fees. City councillors are currently reconsidering the controversial rate hike plan.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
   Notes:                            
 
 --- Brampton | Story 10 --- [not selected]  (1 source(s))
+Headline: Fanzorelli’s holiday menu lists three courses for $71 - Bramptonist
+URL: https://news.google.com/rss/articles/CBMihwFBVV95cUxNekhFZDlfMWhMajg0ZlA1WGFlT3ZNV3VDMW9NWUNGRUlYeno3SElZNWI0LVVzUGR4UHVvdzZLdk5KZDJ4OXcydmJ1N0Z6TEVlNlI5c0p3cXdVOG5YZlNWeXNSa1JZOHFqbVhRdDNIQ0pzb09nRVRzdnZzS1RlSTNGREgzU1lPSVU?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Brampton | Story 11 --- [not selected]  (1 source(s))
 Headline: Fallen OPP officer honoured in Brampton - CityNews Toronto
 URL: https://news.google.com/rss/articles/CBMijgFBVV95cUxORVo0b01pdXpKRVVaWVRCaDV0WGNuWVBoUi1Sck1EQjE4bms4MjBQZEJhYUE4aE1oNUZnMmY2RFhEMmEzUE9VVHVKcVhqc25RYm4tZWxvYzEwQ3lwQ1FZVTFwQ1lIYWNfZTR5ZExoblh6TTlXNXVwbFpxaVVXV2lRSlk5NWVPZ2JVcjJaajhB?oc=5
 Feed: GoogleNews
@@ -863,44 +887,52 @@ Feed: GoogleNews
   Headline  (good / bad / note):   
   Notes:                            
 
---- Brampton | Story 11 --- [✓ SELECTED]  (1 source(s))
-Headline: Police shut down another illegal pot shop in Brampton - insauga.com
-URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxOMDNlMjY5SXNVLUxORGp3WXloLU5KTG5idmFTT09PTUx0dG9OQWtMNC0tTlBxLXdjTnRsYlRxdDZiYjMzcHJHd3huZUM3RWZKUnJrNXZ0dFROY2JfQktPaHByTFdiS3BJdHNwZWxJaks0X1JscGxvQmkwN2czWV80anUxaWk?oc=5
+--- Brampton | Story 12 --- [✓ SELECTED]  (1 source(s))
+Headline: Brampton planning committee revisiting minor variance fees two years after 1,600 % hike - Brampton Guardian
+URL: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0RSbTRRalNFdkFYaW1sUjhlZHpVdXh1MlNYSTJjNEI1LWQ3T1ZWYXFiTXppREdWYkFPSU8yX2ZxSTR1NHVFSS1SN3l2alNYb0pKNHBHWldWamV2eTZ4MDBiaG5JRllJa09zdDFoTjczVFRydGIyM1VTRmdOcUttOTQxTDVPR0hPQ196V21SNGFqdlZVam5xN3o0OFZTSTNTUU5yWkI3cG9PbnBrYnEyeFMtZEFiWXQzR1I1Y3F3blloTFZpQkpnV1RqV3dkSDRKeHMtR3h3?oc=5
 Feed: GoogleNews
 Category: Local
-Summary: Peel Regional Police have shut down another illegal cannabis storefront operating in Brampton. This enforcement action is part of ongoing efforts by local authorities to crack down on unlicensed dispensaries within the city.
+Summary: The Brampton planning committee is reviewing minor variance fees following a controversial 1,600 percent increase implemented two years ago. Local officials and residents will re-evaluate the financial impact of these steep fee hikes on development and property adjustments.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Brampton | Story 12 --- [✓ SELECTED]  (1 source(s))
+--- Brampton | Story 13 --- [✓ SELECTED]  (1 source(s))
+Headline: 40 storeys, 466 suites — Brampton’s new tallest building now open for residents - Brampton Guardian
+URL: https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1pzdzV3RG9HOG1jOHFMb01jOFNpeXBiT2Utbk9rYXo1UlFGdHNPQWVWOEdYaHE4djJTSWN3TzFqY1ZaUlJkRkNYbE5yUV96WDdaRG9OdU0wRHZJTWNCV242S1hvZ2tpRmNmZFVERjFDaHJOd2c1dEFoZjZGQXQxVDdSVUV6NTJhZ19rMmRJaGpSSFJsWmVYcVZ3VzhOd3V2ODcyeHM3b1JBbURGYWlDY203VmJGOURvLWlaUUNhNA?oc=5
+Feed: GoogleNews
+Category: Local
+Summary: Brampton's new tallest building has officially opened its doors to residents. The 40-storey residential tower adds 466 new suites to the city's housing market.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- Brampton | Story 14 --- [not selected]  (1 source(s))
 Headline: 2 Brampton restaurants warned over food safety violations during inspections - Brampton Guardian
 URL: https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2R2WHpJUk85QkVOcFFLQ3pfYzU5VWQ2dWwwNW5YNGc3OWxYVHhLTTZrTHVDb3p3cENIemFwS2ZIZURtWE1KcHI1T2FkVGFqc1BaLW80WW1wRGJjSEtDbVIzVW1pc3hfSkQ3eXBUSlZvdVdOelI5bC1uX3dBVDJiNDJMbjZxZ3lsUWVqWGFVOFY3eVphY2k2bUxaYlV1SElITlFXWWxTenRtNjVRaTNQZG0tMzF2T2dxbDdELVBvd2xBM0R2?oc=5
 Feed: GoogleNews
-Category: Local
-Summary: Two restaurants in Brampton received formal warnings following recent municipal food safety inspections. Public health officials identified violations during their routine checks of local
-  Selection (good / bad / missed): 
-  Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
-  Notes:                            
-
---- Brampton | Story 13 --- [not selected]  (1 source(s))
-Headline: Carney says Canada could turn to Chinese automakers if Trump trade talks fail
-URL: https://www.cbc.ca/news/politics/canada-china-carney-auto-9.7423156
-Feed: NewsAPI
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- Brampton | Story 14 --- [✓ SELECTED]  (1 source(s))
+--- Brampton | Story 15 --- [not selected]  (1 source(s))
+Headline: Some neighbourhoods get temporary pass on wide driveways in Brampton - insauga.com
+URL: https://news.google.com/rss/articles/CBMimAFBVV95cUxOeGJJTzllVjM0cm92aE1uc3VEY0N4NGtaMmpVcGhxLU91VnVST1NxZFpTNkk4cUYwclQ0YWVuT3FPc0FmaUVZT2RwOGwzSkI3VUxJcDlFa0N4cUZBXzFDRzk2bVNxU0xzZ1R4bEtiZk10UGZWd3hTNUFfTm82bUJKVDhqOVhSelhpU01PQW9SbEYtQkptQWE2VA?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- Brampton | Story 16 --- [✓ SELECTED]  (1 source(s))
 Headline: Male pronounced dead following shooting in Brampton - CP24
 URL: https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUQ4QUNKdjFlc0N1TDdhV1dVbTBKNUtJNGFwc1R1OHl4Rjc4RVlUVk5ReDlCMl81VVI1UDNpLWNUQnY2QXBnZzZHcUkxdTZyYVAtSm5QQ05LNWVqZ2dDNkxYeGllRUlIMlo0NHJPN2VhMWtNWnFranVZU284bEtwaDlRMWQ5cnZUTGFRbE5reGhaQkd0ZHdGRDJRbUc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAIM0b-_r-bIyuQ2BrMC7rKsUrb-VppBDewbyYJHWOtDKZCqtGpUdTasVECeGTOHv8juGsnQ_AOvtAbuB3QIKlNJrheBfBp
 Feed: NewsAPI
 Category: Local
-Summary: A male victim was pronounced dead after a shooting incident occurred in Brampton. Police and emergency services responded to the scene to investigate the fatal event.
+Summary: A male victim has died following a shooting incident in Brampton. Local authorities are currently investigating the circumstances surrounding the fatal event.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
@@ -911,39 +943,71 @@ Summary: A male victim was pronounced dead after a shooting incident occurred in
 CITY: York
 ##################################################
 
---- York | Story 1 --- [not selected]  (6 source(s))
-Headline: Reservoir Investors Wesbild, Richmond Hill to Take Indie Publisher Private - Billboard
-URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxQUjVzUjEwTnFvUnZ2UzVqSU9xUUNFcHRiRkQxVVlHUk9uZ3lqZGVhSk5pczcxQ1FPYlA5ZEZGV053UGxjQmlvVnJFbjg3QkJsZVIwWDkzalIxWVlVNnJYNVN6b1hYTXpuVENwaDFOZmtEQjNRMVYyLXk0aGRKbmNQcjZ1ZDg0dF9RYVE?oc=5
+--- York | Story 1 --- [not selected]  (1 source(s))
+Headline: 60-acre sports park coming to Markham, but where and when unclear - NewmarketToday.ca
+URL: https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0lmaWZKdXdFSUhzc0U2a2JRa3NVS3ZJcUFNS3VQcUlzWjhPaE55N0VBWkN1d3Y1ZTB2TWp3SGowckRpb1pHN2RMQ3dpQV9wTEdFcGhHbTJzdXhDMUMzZUtUZ3B2ZHNaeGpqc1BkN2ptcEcxUUp3d2ViTTZOMXZ2VEQ1bE1QR2pSdUEwWEY1UFJmdFhzeFlaSnlNZHdPSHVqekFGZnZvZzdlNEFMX015M0hhRDI?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 2 --- [✓ SELECTED]  (3 source(s))
-Headline: Judge grants bond, delays trial for former Richmond Hill teacher accused of indecent act in classroom - WCAX
-URL: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd2NTXzcteTcxMV8zRWVwV290Q1A4V3JnUFB0UFRoaGJWcjRaZjlQNDZSZDNXMkdPTi1yWmE5aTVZS041d1NsZDVlbGJPblRMaEc2d1ppR1p4dnJHeVJzWGJGSEJmSE9JUlBPa25SZTd6aXAtZTg0Vjlfb3E1UXc5X21YZERvN1J4ZFdMUUdPSVNtaUZ3TXgyQW1BUUhIU0tZQXZyRDVONG0ySTd6QjRLTnpRd1RZX3Nxemk0QjVrOWJCTGNINXNUNg?oc=5
+--- York | Story 2 --- [not selected]  (1 source(s))
+Headline: Vaughan adds new dates for upcoming youth career clinics in new year. Here's what you need to know - YorkRegion.com
+URL: https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnBTRk5CRjJfMjhJUmRYdkliUS1INHpjRi1oUkQ3eFBUckNfRjRJNWw4SFR5cDU2bm00T3FSNXpkQlhRYlUwdDZoTzNTbDBmbkVKRDdKVEFmOERRdDFBMkJwc285aDRXclRwTzZVLXFOWEtBbzBCS0V2cjgtc0N0MEgtQlEyV0RDZzdlTmoyV280YzdoZDl5dUl1OEpEY29YWUdrRUcwb08taGhWek0ybnVLejRkSE16ZXVNX2QxT29aUzI2OHhKR3BLOEE?oc=5
 Feed: GoogleNews
-Category: Local
-Summary: A judge has granted bond and delayed the upcoming trial for a former Richmond Hill teacher. The individual is facing criminal charges related to an alleged indecent act committed inside a classroom.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
   Notes:                            
 
---- York | Story 3 --- [✓ SELECTED]  (2 source(s))
-Headline: Mother of toddler killed in Richmond Hill, Ont., daycare crash says she will never forgive driver
-URL: https://www.cbc.ca/news/canada/toronto/richmond-hill-daycare-crash-sentencing-hearing-9.7452822
-Feed: NewsAPI
-Category: Local
-Summary: The mother of a toddler killed when an SUV crashed into a Richmond Hill daycare delivered a victim impact statement in court on Tuesday. In the statement, she expressed that she will never forgive the driver for the fatal incident.
+--- York | Story 3 --- [not selected]  (2 source(s))
+Headline: Reservoir Media To Be Acquired By Wesbild & Richmond Hill - MusicRow.com
+URL: https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWZqSG9Xem9wbFJLWWlWLXhUeEt0dWc3XzFyTGs5NGtQNXpYSm9ETmdOeV9GSm5XLU5zR1BvU3l0ZFRldUY3Y3FiQUQtV0dGdkdGa092Q0tqaEU1UVhKYzBBWVQwdmM5MVJyZmtMUzQ4ZE10UHUtckZub2ktVU5IOFhlcFJpekVjR09QTWRR?oc=5
+Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
   Notes:                            
 
 --- York | Story 4 --- [not selected]  (1 source(s))
+Headline: 2027 New Year’s Eve in York Region – Fireworks, Family Events and Dinner & Dance Parties - To Do Canada
+URL: https://news.google.com/rss/articles/CBMid0FVX3lxTE9pVS14VmxYajNZUXNzMXUzdHJSdy1uWGstVVc3T2hfTWYxOUxsZnd6bl9aX00zZVRsTDZvNlRQaDEwS3Noa1RwZjBEYmZvbmRVczhMV2poMHJoOXpHcTRodVpzQnVrVWNLRTI3ZjNBNk4wVHN0RDRJ0gF8QVVfeXFMTjdsOXprVkhsclZNUWNwR2Q2SDZ2RXB4eG5VanZwZzA3VmNNa0FyOEVwTjZJRjBxLUNiUHJ6VDl2M1FMRE5UQS1sdGRmbUZOQnNrNzFZNkhweTQzcUhFMWtoMEJZdWY3a1VVc1VtemtvLXY4Tmw4ZVJPVnBWUA?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- York | Story 5 --- [✓ SELECTED]  (1 source(s))
+Headline: Richmond Hill woman charged after Bradford impaired driving crash - Barrie 360
+URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxOTEpGRzVVU2R0Wko3XzdMVmZoMFNoN1dud2d1TGtRME9MZzVCMEJ4bUo2RmdRZUR5NHBOMkNnU0dyZEtkbmFTWkFjcF9kM1lGOTVLZHpUOGpxa3BjUWtKdURwa3YyaVQycHJVRDNCakJJVDd3RS1Cd2lBa05iMW5JZU1ZcmtxbG5XdHc?oc=5
+Feed: GoogleNews
+Category: Local
+Summary: A Richmond Hill woman was arrested and charged following an impaired driving crash in Bradford. Local authorities are continuing to investigate the incident reported by Barrie 360.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- York | Story 6 --- [not selected]  (1 source(s))
+Headline: Family of Richmond Hill pilot killed in Potomac crash backs ROTOR Act - WTOC
+URL: https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGxTbGJHTFFVN2h4Z3ZaVjRXb3U1OHVwVWg2VzhuUFdqM2FSV3l6eGo1R1hlQmlpbTZKT1dGb2x4S0l0RlNJNmpOSzRQaDBKNXpnMFNWVlhhNDBseTBQd3NsMnBETHZqOWw0OF93RkMyMGl1Qm9MN1VqMkQta2JOdVVZZ2pWZXJHSmxqLVhObXNQeWh0RHdlTWlJalNMZU1VVGJWQQ?oc=5
+Feed: GoogleNews
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Notes:                            
+
+--- York | Story 7 --- [✓ SELECTED]  (1 source(s))
+Headline: Vaughan home prices plunge 6.4 per cent to $1.12 million in November 2026 - YorkRegion.com
+URL: https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUk5BLUJNb2xUZ1RLLXdueTZXZE1wOW9HNEZDdUFmU3BiMTJOQkNyakx2RE1sYlFoS2p1eDJvRkpMdnhmaTJYNEpCcDVKZHVGVzRDeURvOFRwc09BTDNsQml6blhyTmlTanI4MnlZQWFFWXBSYUc4YTlkWE0zcFhXNWgwZ0ZSVUVfR1R2UmVyWVVHOVJSaVFkUFhhT1lackM0ZzBjLXVERkxua25qa0xVNEhuWm5pMkRVV25KcnNUXzBLTnBLYURfSlloLThGdlJwaDBoY281OU5hYVc5MUItVms5SWlBejRDLVl4d3dOa0lQRlVTdjlRblpjM25tZ2M?oc=5
+Feed: GoogleNews
+Category: Business
+Summary: Home prices in Vaughan dropped by 6.4 per cent, reaching an average of $1.12 million in November 2026. This recent real estate market update highlights a notable decline in property values for the region.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- York | Story 8 --- [not selected]  (1 source(s))
 Headline: Richmond Hill Drop-In Skating & Swimming / Brampton Wards 9 & 10 Family Santa Initiative - CP24
 URL: https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ3RMOTBaU0hyXy1lcnRkTVQtbnBfdkRQeUZlWGE0RmVnU2l4bDlza21LQWVZSkNSbXdrOGVVVmJoS19JcWJFMFJaSGtOVTAxRDhSYnBwd1ItaGEyWTNiM1hpM3h4NUVJNXh5TlVlaDdGVXZfOGZCWnkzOGQzczVUbDNTdUxqV0xxc3FhaUtia0NYUmZCbXVLRXZ3VGNITWwzdGx3T3pIS25nZVZWbllOZV9wcnFOcFpuMWlwQ0p3?oc=5
 Feed: GoogleNews
@@ -951,51 +1015,51 @@ Feed: GoogleNews
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 5 --- [not selected]  (1 source(s))
-Headline: Founder of Mill Pond Outdoor Services receives Richmond Hill Young Entrepreneur Award - YorkRegion.com
-URL: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT0VuNDFtdUU0ZDJ1MDRlMnZOenktLXJRSTdhLXdkUUJ3LUpBdVI4T3RHaUU0SngtV2NGcVN1QVBNY2YxWnJ6dUtEMGFXM1FtVWJNWXlkUnJKVzVOcmlZVGN2RGlLMk41STZ5b2JLdXJhUDlzWGdObUt1eGJYV251QTdsMUQ0M0dwZ2lOOHlwcTY3VFI1c0ZsYlNmSnZ3ZXREYzJpYXk3QXJSUk5ZRXBXMkhUQjlqNGNmVk5xNFJFQWxVUFRnUklib3F5eHE3QkJpODl3Rg?oc=5
+--- York | Story 9 --- [not selected]  (1 source(s))
+Headline: Watch Katelyn Markham Reports Her Missing | Dateline: Secrets Uncovered Season 18 Video - Oxygen Official Site
+URL: https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDkzMV9WM0pEX2JnUTdWbHJmZ2ZGSFdCNzZoR093YUhYUTlTUXd5T0gyWGJrOTVZanZMTkQxVzVrU2R3UTB5ajFEMmdtSHlSRlJvMDA1Ym4yVDQycU10RXVoOWlhemM2RFBuWDVKZ28xcm12d2piR0Z6eVoxaGhlX1RuQXkwbmZfc3dmTnpzWWxpTi1xMk1lTmRNZFo5U0FVNngxUA?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 6 --- [not selected]  (1 source(s))
-Headline: High Grades For Richmond Hill - Vox Markets
-URL: https://news.google.com/rss/articles/CBMic0FVX3lxTE52Tl9HRUZGY1p2NTZsZlVmOU1SYUtsYUdOMWtDMjlfc09Zb0FFM2w3dkNoeldDOGllRlB2WEhGNHFXbzV0UlJBVXcwVW9YenQ3V2IxWWZ5aUt1NTVJTE1reUJncTRBSkgzaVVTemN2RUxnVDQ?oc=5
+--- York | Story 10 --- [not selected]  (1 source(s))
+Headline: Discover the inspiring story of George Vaughan, a 18th-century landlord who helped - www.strabanenow.co.uk
+URL: https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUtUWUNXOGhoS24yNmhhUTY4VnZfWUR3QlJDbnpZQ29LaUtfcDJ6c0xEWlhoTUdyWHY2OVZQQkRkU0M4RHkxcy1FdHdhai1NbDRTWjlWaU55ZHJyWTludWJNenNTS0dfVU1PYUxVam1VeE8yY05JTnN2Q3NySFh2XzNQd2ZZQjF2VXBieFRR?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 7 --- [not selected]  (1 source(s))
-Headline: Capacity Marine Appoints Damon Vaughan as President - Howl.Link
-URL: https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxUzM4eWRMMFNWc0hTeXNtSHZXTG55a0Q2Z1ZSVVRTS1JnMkVvU2E4S05hOUVZbjBKVWxn?oc=5
+--- York | Story 11 --- [not selected]  (2 source(s))
+Headline: Judge grants bond, delays trial for former Richmond Hill teacher accused of indecent act in classroom - WCAX
+URL: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd2NTXzcteTcxMV8zRWVwV290Q1A4V3JnUFB0UFRoaGJWcjRaZjlQNDZSZDNXMkdPTi1yWmE5aTVZS041d1NsZDVlbGJPblRMaEc2d1ppR1p4dnJHeVJzWGJGSEJmSE9JUlBPa25SZTd6aXAtZTg0Vjlfb3E1UXc5X21YZERvN1J4ZFdMUUdPSVNtaUZ3TXgyQW1BUUhIU0tZQXZyRDVONG0ySTd6QjRLTnpRd1RZX3Nxemk0QjVrOWJCTGNINXNUNg?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 8 --- [not selected]  (1 source(s))
-Headline: 'Too stunned to speak': Markham father sharing the joy after $100K lottery win - AuroraToday.ca
-URL: https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEtKcmRhS3lUWXZjVXM2LVM1NEZpUXBRNk0wWGZfOWgtRHRwdzRWZC01QmdYS0dvZW9qdGZCNUNCd2RUT05fY0REQVFhWFAweHNBamEyb0Y4ZG5NQzFqcE1kOXB5c1AyQzBYeXZPVktiSGpKOUlBWVZzRHIzTlByby16R1o4YTFXVG9WaHhqTGcwQkhkN1NmeFJIRUw2T2JLUmdMM1RlcjlFdWFJX2c1akE2T2ZYUU13b0F6Rmd3?oc=5
+--- York | Story 12 --- [not selected]  (1 source(s))
+Headline: Lord Markham CBE - Politics.co.uk
+URL: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ISEZOeUlPNjM5UGhUX0JVclU0RF96c3NNUjhjVGFCcVhyTDhidHVMQUZpaDA3T3JWSmhUNUhfQkpfODFIano1UXNoQzBUX2w0RThXXzE0ZDlzRUk?oc=5
 Feed: GoogleNews
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 9 --- [✓ SELECTED]  (1 source(s))
-Headline: A Markham Maker of Ultrasound Machines Is Betting $96.7 Million on Growing at Home - ontariopost.ca
-URL: https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzFUWXhEZDlCbE13bGRkQldqTUd3TE51MUZ2Mm16eFY5YTJnbHBVb2ZnMzI0ZjJ0NUJsS1BLck5qenQtNGlQdkhfcEwzQTY2dC14eWxLMGdnb28tOURUT0EwNl9WeVRrUjhWMDQ5VW9ianRqN1NTOGNHcTNVR3JQMC05SDdnVFNaN2hyeEl1TVhpRjRZM2dKQmlqOGl5MEZld2VRRjNxRnJUd3d3ZnFac213?oc=5
+--- York | Story 13 --- [✓ SELECTED]  (1 source(s))
+Headline: Markham phone retailer victim of latest smash-and-grab theft - Toronto Sun
+URL: https://news.google.com/rss/articles/CBMif0FVX3lxTE1hVmhmVlFhYXljTkp5TUcxWjE2bVR6dHZDa0pGRm8xdFdDT0o4LTdFMzN5VWM3dWVmbEluaVY4VklSOURtVm1IeWdKSERxWllHUkpTZVNqT0dxbWEyMXNmckI4WEpvY2lZTHBGZEdLaUhJS2MwV0ZRUENqQkRmX00?oc=5
 Feed: GoogleNews
-Category: Business
-Summary: A Markham-based ultrasound machine manufacturer is investing $96.7 million to expand its operations domestically. This significant financial commitment aims to drive growth and strengthen the company's market presence within Canada.
+Category: Local
+Summary: A mobile phone retailer in Markham became the latest victim of a smash-and-grab robbery. Police are currently investigating the incident to identify the suspects involved in the theft.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- York | Story 10 --- [not selected]  (1 source(s))
+--- York | Story 14 --- [not selected]  (1 source(s))
 Headline: How fast-moving Crocombe slowed it down to seal series win
 URL: https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo
 Feed: NewsAPI
@@ -1003,7 +1067,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 11 --- [not selected]  (4 source(s))
+--- York | Story 15 --- [not selected]  (4 source(s))
 Headline: ‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else
 URL: https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/
 Feed: NewsAPI
@@ -1011,7 +1075,19 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 12 --- [not selected]  (1 source(s))
+--- York | Story 16 --- [✓ SELECTED]  (2 source(s))
+Headline: Mother of toddler killed in Richmond Hill, Ont., daycare crash says she will never forgive driver
+URL: https://www.cbc.ca/news/canada/toronto/richmond-hill-daycare-crash-sentencing-hearing-9.7452822
+Feed: NewsAPI
+Category: Local
+Summary: The mother of a toddler killed when an SUV crashed into a Richmond Hill daycare delivered a victim impact statement in court on Tuesday. She stated that she will never forgive the 70-year-old driver responsible for the fatal tragedy.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- York | Story 17 --- [not selected]  (1 source(s))
 Headline: Canadian Iman Vellani teased to reprise role of Ms. Marvel in Avengers: Doomsday
 URL: https://www.cbc.ca/news/entertainment/iman-vellani-avengers-doomsday-9.7456463
 Feed: NewsAPI
@@ -1019,7 +1095,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 13 --- [not selected]  (1 source(s))
+--- York | Story 18 --- [not selected]  (1 source(s))
 Headline: 2027 Oscars Short Film Contenders: ‘anyone lived in a pretty how town’ Director Daniel Kreizberg
 URL: https://www.cartoonbrew.com/awards/anyone-lived-in-a-pretty-how-town-daniel-kreizberg-270038.html
 Feed: NewsAPI
@@ -1027,19 +1103,15 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 14 --- [✓ SELECTED]  (1 source(s))
+--- York | Story 19 --- [not selected]  (1 source(s))
 Headline: Police seek suspect after synagogue vandalized near Toronto
 URL: https://www.israelnationalnews.com/news/436482
 Feed: NewsAPI
-Category: Local
-Summary: Police in York Region, Ontario, are searching for a man suspected of attempting to break into a synagogue in Richmond Hill last month. Investigators are seeking public assistance to identify the suspect following the incident involving extensive property damage.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
-  Category  (good / bad / note):   
-  Summary   (good / bad / note):   
   Notes:                            
 
---- York | Story 15 --- [not selected]  (1 source(s))
+--- York | Story 20 --- [not selected]  (1 source(s))
 Headline: There Was Only One Michael Caine: Baz Bamigboye Remembers A Lifetime Of Iconic Work
 URL: https://deadline.com/2026/12/michael-caine-baz-bamigboye-tribute-1237237876/
 Feed: NewsAPI
@@ -1047,7 +1119,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 16 --- [not selected]  (1 source(s))
+--- York | Story 21 --- [not selected]  (1 source(s))
 Headline: Casting News: Beyond The Gates Recasts Greg Vaughan, Kevin Kline Reunites With Meryl Streep, And More
 URL: https://www.tvline.com/2327133/beyond-the-gates-greg-vaughan-recast-colin-egglesfield-kevin-kline-the-corrections/
 Feed: NewsAPI
@@ -1055,7 +1127,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 17 --- [not selected]  (1 source(s))
+--- York | Story 22 --- [not selected]  (1 source(s))
 Headline: The England opening batting pair made in Wales
 URL: https://www.bbc.co.uk/sport/cricket/articles/cw1mdzn9dzpzo
 Feed: NewsAPI
@@ -1063,7 +1135,7 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 18 --- [not selected]  (1 source(s))
+--- York | Story 23 --- [not selected]  (1 source(s))
 Headline: Parts of Queens and the Bronx need more bike lanes to keep up with cycling boom, report says
 URL: https://gothamist.com/news/parts-of-queens-and-the-bronx-need-more-bike-lanes-to-keep-up-with-cycling-boom-report-says
 Feed: NewsAPI
@@ -1071,12 +1143,12 @@ Feed: NewsAPI
   Headline  (good / bad / note):   
   Notes:                            
 
---- York | Story 19 --- [✓ SELECTED]  (1 source(s))
+--- York | Story 24 --- [✓ SELECTED]  (1 source(s))
 Headline: Markham Rogers customers stuck in cellular ‘dead zone’ for over a year
 URL: https://mobilesyrup.com/2026/12/07/rogers-markham-ontario-wireless-dead-zone/
 Feed: NewsAPI
-Category: Tech
-Summary: Rogers customers in Markham have reported a persistent mobile cellular "dead zone" that the telecommunications carrier has failed to resolve for over a year. Residents and local users are demanding action from the company to address the ongoing service outage and connection failures in the area.
+Category: Local
+Summary: Rogers customers in Markham have been dealing with an unresolved mobile cellular dead zone for over a year. Affected residents have raised concerns with the carrier, but the service issue remains unaddressed.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
@@ -1087,12 +1159,12 @@ Summary: Rogers customers in Markham have reported a persistent mobile cellular 
 CITY: Peel
 ##################################################
 
---- Peel | Story 1 --- [✓ SELECTED]  (3 source(s))
+--- Peel | Story 1 --- [✓ SELECTED]  (2 source(s))
 Headline: Alleged $7.2M fraud leads to arrests in Toronto, Mississauga and Brampton - insauga.com
 URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxNNElIbUhlbTZIMlRUZ2dyMkhIa3FsUHdqSjFCX0pveHZDaG92WFZyMENLSWk3dlRvdzI2cmViX1Zpb2hTU0x4WGNfaURHSHBQYXFBZUtMeDktMEhGNzkwdmRPUFhsbWN4XzQ2RGlhUC1aR0RxX2Z5dS1EYkc2TS1ZekNiR3U3bURRVUtHVGNXbVIwczJzUXlnX2tLVVg?oc=5
 Feed: GoogleNews
 Category: Local
-Summary: Police have arrested multiple individuals across Toronto, Mississauga, and Brampton in connection with an alleged $7.2 million fraud scheme. Authorities are continuing their investigation into the financial crimes spanning the Greater Toronto Area.
+Summary: Police have arrested multiple individuals across Toronto, Mississauga, and Brampton in connection with an alleged $7.2 million fraud scheme. Authorities are continuing their investigation into the financial crime.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
@@ -1103,19 +1175,47 @@ Summary: Police have arrested multiple individuals across Toronto, Mississauga, 
 Headline: Peel Regional Chair Nando Iannicca may use strong chair powers to appoint committee heads - Caledon Enterprise
 URL: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdW0wUzlqeGZjdEpyc1RpNFRhSE1MWi1vUWZkcEtwWFB2MEdhREVhTFdOT2xWQnlTM3RKWWdTWFdBTUgzaGdBZ196M2tJUG9Fd1FqcmwzNjdJMmxZSTVrZ1RRazZUNVFSYWFGelprY3Q2LUNudFRQWFpSUGxaa29JRDhDWTZ6eDBYRDB0Z1ZhS1lLRW93R05PR2NaU1pIdXJ6OVB2ODk4cklzQjhBU2VmVW9jLU9DcEtZMHM2bm5GTlE3NVRfcW1UWklkVFUtS00tRmNrM0oxQQ?oc=5
 Feed: GoogleNews
-Category: Politics
-Summary: Peel Regional Chair Nando Iannicca is considering utilizing his strong mayor powers to directly appoint committee heads. This potential move could significantly alter the leadership selection process within the regional government.
+Category: Local
+Summary: Peel Regional Chair Nando Iannicca is considering utilizing new strong mayor and chair powers to directly appoint committee heads. This potential move could significantly alter the leadership selection process within the regional government.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
   Category  (good / bad / note):   
   Summary   (good / bad / note):   
   Notes:                            
 
---- Peel | Story 3 --- [not selected]  (1 source(s))
-Headline: Dec. 16 weather: Chance of snow across southern Ontario - insauga.com
-URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWEzLVMyY2dUM0lhZ0xGckZGMW9tN3NHUFhlcFhLLU9aeTRQY29Pd0dRU2RQWnhHWHZtODFKNVAwSXJ4bEZ4SV80THZYaVFpLWhRWWprN081M0V2dFUzZVEtYThGQ1FkanQ1VnJxUWFmb2ppQ3l3UDVPN2lIU3JQOERyRHQ?oc=5
+--- Peel | Story 3 --- [✓ SELECTED]  (2 source(s))
+Headline: Dec. 17 weather: Showers and flurries possible across southern Ontario - insauga.com
+URL: https://news.google.com/rss/articles/CBMimAFBVV95cUxPcG91RkhRWGdyandrdVo0Z3E3bTRuYm1ZVXp6TjBUYjVzb1JmNFF3Z09qVW13T0pnZnJPYzRmOVdnNlBIWVBMT0lSdTdwa1A1bnFuZUZhWmZqRW9mRDBXSGJ0RGU5TDBoZ0s3SGR2dTRoc1ZIVjE0Qm5pWHlEV25jOG1vbGdoWUgtQm1id01BUHVSLVhxM3FBTQ?oc=5
 Feed: GoogleNews
+Category: Local
+Summary: Southern Ontario can expect a mix of showers and flurries on December 17. Residents across the region should prepare for unsettled weather conditions throughout the day.
   Selection (good / bad / missed): 
   Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- Peel | Story 4 --- [✓ SELECTED]  (1 source(s))
+Headline: Peel Region 2027 New Year’s Eve – Brampton, and Mississauga - To Do Canada
+URL: https://news.google.com/rss/articles/CBMieEFVX3lxTE9CbTNQVDVqTFdKbTJsYTd1TTFaaEJHdjRWOWhKWkhHRFJrdXV5RUh2YUxBV2RHVk1kVTZjTlI4MkVsaGxGNi00SWRQVHBzSXZraXFLeGxaOTF0SENYX1pnYnBsU1dNVVExb0l3SjE4V1Y2dHUyaEVybtIBfkFVX3lxTE1ERUlVb0hTUlA2dVJHcUxEc0VGVURyUGtvMTBhYVFNZF9OUUVVX25YaGFPWXRqOEpmRFFlYnJveUFkZkFuQlBCay12bVlINmhWM21FWVNXZmh5R3l5QjhvV0FGQ2Qyb3JNbUlFTXJaOUtGSm1JRktRSkwtMUpIdw?oc=5
+Feed: GoogleNews
+Category: Culture
+Summary: This article provides information on upcoming New Year's Eve events scheduled for 2027 in the Peel Region cities of Brampton and Mississauga. It serves as a brief event listing for residents and visitors looking to celebrate the holiday.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
+  Notes:                            
+
+--- Peel | Story 5 --- [✓ SELECTED]  (1 source(s))
+Headline: Stolen vehicles and cargo worth $350K seized in Ontario raids - insauga.com
+URL: https://news.google.com/rss/articles/CBMijgFBVV95cUxPNGJ3ajYxeGkzMmx6blc5YXYwbl9hWTdrdUhGb1hBTHVlM2M2c3RnaFRxS3VPMDA1ZEhKV29Vb1pRT0RYLXZPY2tZRnZGb1hPR2FFNmYxX0pLNkFHWE1qS0ppNHBXT1hQeHdDYjU5aC1tRlhqQTd4aGRMcnVJTzRvbnpCQW5kTFd5cUh2Vldn?oc=5
+Feed: GoogleNews
+Category: Local
+Summary: Police in Ontario executed targeted raids that resulted in the recovery of stolen vehicles and cargo valued at approximately $350,000. Authorities continue to investigate the thefts as part of an ongoing effort to combat organized property crime in the region.
+  Selection (good / bad / missed): 
+  Headline  (good / bad / note):   
+  Category  (good / bad / note):   
+  Summary   (good / bad / note):   
   Notes:                            
 
